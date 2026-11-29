@@ -2,6 +2,7 @@ name: Phenix - mise à jour
 on:
   schedule:
     - cron: '7 7,9,11,13,16,19 * * *'   # UTC = heure de Ouagadougou
+    - cron: '37 10,11,12,13,14 * * *'   # dernière minute : de 4 h à 1 h avant le départ
   workflow_dispatch:
     inputs:
       date: { description: 'Date AAAA-MM-JJ (vide = aujourd’hui)', required: false }
@@ -14,6 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   maj:
+    if: github.repository == 'phenix18/phenix-pronostic-data'   # pas de robot en double sur le dépôt de code
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

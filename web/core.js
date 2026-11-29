@@ -57,6 +57,10 @@
       }
       if (j.testPmuc) r.testPmuc = { choix: nums(j.testPmuc.choix, 8), synthese: nums(j.testPmuc.synthese, 8), tocards: nums(j.testPmuc.tocards, 4) };
       if (j.fige && j.fige.fusion) r.fige = { quand: texte(j.fige.quand, 20), nadiya: nums(j.fige.nadiya), synthese: nums(j.fige.synthese, 20), fusion: nums(j.fige.fusion, 8) };
+      // Phenix 4 : photo du matin et dernière minute (4 h à 1 h avant le départ).
+      if (j.matin && j.matin.fusion) r.matin = { quand: texte(j.matin.quand, 20), fusion: nums(j.matin.fusion, 8), nb: Number.isInteger(j.matin.nb) ? j.matin.nb : 0 };
+      if (j.dm && j.dm.fusion) r.dm = { quand: texte(j.dm.quand, 20), fusion: nums(j.dm.fusion, 8), nb: Number.isInteger(j.dm.nb) ? j.dm.nb : 0,
+        derniers: nums(j.dm.derniers, 3), fiab: typeof j.dm.fiab === 'number' && j.dm.fiab >= -1 && j.dm.fiab <= 100 ? j.dm.fiab : -1 };
       var a = nums(j.arrivee, 5);
       if (a.length === 5) r.arrivee = a;
       out.jours[d] = r;
@@ -367,6 +371,6 @@
 
   var api = { lireRevue: lireRevue, TZ: TZ, SEUIL: SEUIL, aujourdhui: aujourdhui, heure: heure, dateLongue: dateLongue, lire: lire, nettoyer: nettoyer,
     fusionnerDonnees: fusionnerDonnees, completNadiya: completNadiya, listeSources: listeSources, fiabilites: fiabilites, echelle: echelle,
-    analyser: analyser, mises: mises, score: score, extraireNadiya: extraireNadiya, lireNadiyaCourt: lireNadiyaCourt, figer: figer, controlerMethodes: controlerMethodes, suivi: suivi };
+    analyser: analyser, classer: classer, mises: mises, score: score, extraireNadiya: extraireNadiya, lireNadiyaCourt: lireNadiyaCourt, figer: figer, controlerMethodes: controlerMethodes, suivi: suivi };
   if (typeof module !== 'undefined') module.exports = api; else root.Phenix = api;
 })(this);

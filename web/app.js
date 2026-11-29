@@ -8,13 +8,39 @@
   var data, date = P.aujourdhui(), jourCourant = date, unite = lit('mise', 500), etat = { actif: true, texte: 'Vérification de la licence…' }, appareil = '';
 
   var collecte = lit('collecte', null), enCours = false;
-  function recharger() { data = P.fusionnerDonnees(embarque, distant, collecte, manuel); }
+  // Photos du matin / dernière minute calculées sur cet appareil (le robot, s'il en publie, passe devant).
+  function instants() { try { return P.nettoyer({ jours: lit('instant', {}) }); } catch (x) { return null; } }
+  function recharger() { data = P.fusionnerDonnees(embarque, instants(), distant, collecte, manuel); }
   function dire(id, msg) { var el = $(id); if (el) el.textContent = msg; }
+  var minuteur;
+  function toast(msg) { var t = $('toast'); t.textContent = msg; t.hidden = false; clearTimeout(minuteur); minuteur = setTimeout(function () { t.hidden = true; }, 3500); }
+
+  function memoriser() {
+    var auj = P.aujourdhui(), jr = data.jours[auj];
+    if (!jr || jr.arrivee || !window.Obs) return;
+    var cj = Obs.instantanes(JSON.parse(JSON.stringify(data)), auj, P.heure()).jours[auj] || {}, inst = lit('instant', {}), mem = inst[auj] || {}, change = false;
+    if (cj.matin && !jr.matin) { mem.matin = cj.matin; change = true; }
+    if (cj.dm && (!jr.dm || jr.dm.quand < cj.dm.quand)) { mem.dm = cj.dm; change = true; }
+    if (change) { inst = {}; inst[auj] = mem; ecrit('instant', inst); recharger(); }
+  }
+
+  function partager(quoi) {
+    if (!etat.actif) return toast('Licence requise pour partager le pronostic.');
+    var a = P.analyser(data, date), c = a.jour.course || {}, x = Obs.etudier(data, a, P.heure());
+    if (!a.fusion) return toast('Rien à partager pour ce jour.');
+    var dm = quoi === 'dm' ? a.jour.dm : null, prono = dm ? dm.fusion : a.fusion.prono8, der = dm ? dm.derniers : x.derniers.chevaux;
+    var p = { titre: dm ? 'Pronostic 2 · Dernière minute' : 'Pronostic 1 · Synthèse du matin', date: date.slice(8) + '/' + date.slice(5, 7) + '/' + date.slice(0, 4),
+      course: [c.hippodrome, c.code, c.heure].filter(Boolean).join(' · ') || 'Quinté+', prono: prono, piege: a.fusion.piege, bleu: !!dm,
+      fiab: dm ? dm.fiab : x.fiab.indice, seuil: dm ? Obs.SEUIL_DM : Obs.SEUIL_MATIN,
+      lignes: [['Base Or / Argent', prono[0] + ' / ' + prono[1]], ['Couplé', prono.slice(0, 2).join(' - ')], ['Trio en 4', prono.slice(0, 4).join(' - ')],
+        ['Les 2-3 derniers', der.length ? der.join(' - ') : '—'], ['Piège (gardé)', a.fusion.piege ? String(a.fusion.piege) : '—']] };
+    Partage.partager(p).then(toast, function (e) { toast('Partage impossible : ' + e.message); });
+  }
 
   function rendre() {
-    recharger();
+    recharger(); memoriser();
     var a = P.analyser(data, date);
-    $('principal').innerHTML = V.principal(a, unite, data);
+    $('principal').innerHTML = V.principal(a, unite, data, P.heure());
     document.body.classList.toggle('verrou', !etat.actif);
     $('verrou').hidden = etat.actif;
     $('licence-etat').textContent = etat.texte;
@@ -247,7 +273,8 @@
   // ----- Démarrage : le contenu est déjà dans la page -----
   document.addEventListener('click', function (ev) {
     var b = ev.target.closest('button'); if (!b) return;
-    if (b.dataset.mise) { unite = +b.dataset.mise; ecrit('mise', unite); rendre(); }
+    if (b.dataset.partager) partager(b.dataset.partager);
+    else if (b.dataset.mise) { unite = +b.dataset.mise; ecrit('mise', unite); rendre(); }
     else if (b.dataset.jour) { date = b.dataset.jour; rendre(); window.scrollTo(0, 0); }
     else if (b.id === 'b-saisir') saisir();
     else if (b.id === 'b-extraire') extraire();
@@ -274,6 +301,11 @@
   rendre(); controler();
   if (natif() && Date.now() - lit('derniere', 0) > 3 * 3600000) actualiser(); else if (adresse()) synchroniser();
   setInterval(function () { if (adresse() && !courseCommencee()) synchroniser(); }, 30 * 60000);
+  // Dernière minute : nouvel essai toutes les 15 min pendant la fenêtre (4 h à 1 h avant le départ).
+  setInterval(function () {
+    var j = data.jours[P.aujourdhui()];
+    if (window.Obs && j && Obs.fenetre(j, P.heure()).etat === 'ouverte') { if (natif()) actualiser(); else { if (adresse()) synchroniser(); rendre(); } }
+  }, 15 * 60000);
   setInterval(function () { // changement de jour à minuit, heure de Ouagadougou
     var d = P.aujourdhui();
     if (d !== jourCourant) { jourCourant = d; date = d; $('s-date').value = d; $('r-date').value = d; controler(); }

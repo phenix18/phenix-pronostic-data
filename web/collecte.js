@@ -184,7 +184,9 @@
       }
       if (Object.keys(j).length) out.jours[date] = j;
     }
-    out = P.figer(out, aujourd, maintenant);
+    // Photo du matin, dernière minute (4 h à 1 h avant le départ) puis photo figée avant le départ.
+    var O = typeof module !== 'undefined' ? require('./observations.js') : root.Obs;
+    out = O ? O.instantanes(out, aujourd, maintenant) : P.figer(out, aujourd, maintenant);
     return { data: P.nettoyer(out), journal: journal, lus: lus };
   }
   var HOTES = ['frequence-turf.fr', 'prono-turf-gratuit.fr', 'www.quinturf.fr', 'www.touslesresultats.com', 'pmu-continent.blogspot.com', 'turfin.fr'];

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="only light">
-<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b1020">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https:; style-src 'self'; script-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'">
 <title>Phenix - Pronostics</title>
 <link rel="stylesheet" href="styles.css">
@@ -12,7 +12,8 @@
 <link rel="icon" href="icon-192.png">
 </head>
 <body>
-<header><h1>Phenix - Pronostics</h1><small>Quinté+ · anciennement LONAB · heure de Ouagadougou</small></header>
+<header><div class="logo" aria-hidden="true"><span></span></div><div><h1>Phenix<b>-Pronostic</b></h1><small>Quinté+ · anciennement LONAB · heure de Ouagadougou</small></div></header>
+<p class="bandeau-jeu" role="note">♥ Le jeu de hasard ne doit pas devenir une addiction : joue avec retenue.</p>
 <main>
 <section class="carte jaune" id="verrou" hidden><h2>Abonnement requis</h2><p>Les pronostics sont masqués. Active ta licence dans la carte « Licence » plus bas.</p></section>
 <p><button type="button" id="b-actualiser">Mise à jour : sources + synthèse</button> <span id="maj-msg" role="status"></span></p>
@@ -74,7 +75,10 @@
 <button type="button" id="b-activer">Activer</button><p id="l-msg" role="status"></p></section>
 <noscript><p>Active JavaScript pour la mise à jour et la licence.</p></noscript>
 </main>
-<footer><p><b>Aucun gain garanti.</b> Réservé aux adultes. Joue avec modération.</p></footer>
-<script src="config.js"></script><script src="cle.js"></script><script src="data.js"></script><script src="core.js"></script><script src="collecte.js"></script><script src="licence.js"></script><script src="vue.js"></script><script src="app.js"></script>
+<footer><p><b>Aucun gain garanti.</b> Analyse, pas certitude. Réservé aux adultes.</p>
+<p>Le jeu de hasard ne doit pas devenir une addiction : fixe ton budget, joue avec retenue, ne cherche jamais à te refaire.</p>
+<p class="copy">Phenix-Pronostic · © phenix-226</p></footer>
+<div id="toast" role="status" hidden></div>
+<script src="config.js"></script><script src="cle.js"></script><script src="data.js"></script><script src="historique.js"></script><script src="core.js"></script><script src="observations.js"></script><script src="collecte.js"></script><script src="licence.js"></script><script src="vue.js"></script><script src="partage.js"></script><script src="app.js"></script>
 </body>
 </html>
