@@ -79,6 +79,26 @@
     var r = { choix: liste(/Notre Choix\s*:\s*([\d\s-]*\d)/i), synthese: liste(/La Synth[èe]se\s*:\s*([\d\s-]*\d)/i), tocards: liste(/Tocards du jour\s*:\s*([\d\s-]*\d)/i) };
     return r.choix.length ? r : null;
   }
+  // Turfin : page du jour (provisoire avant 10h) ou page de course archivée (figée avant le départ). La date est contrôlée.
+  function dateEcrite(t, date) { var p = parties(date); return new RegExp(p.j + ' (?:0?' + p.n + '|1er) ' + p.m + ' ' + p.a, 'i').test(t); }
+  function turfinJour(html, date) {
+    var t = texte(html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')), p = parties(date);
+    if (!new RegExp('Pronostic du Quinté\\+ du ' + p.j + ' (?:0?' + p.n + '|1er) ' + p.m + ' ' + p.a, 'i').test(t)) return null;
+    var re = /(?:^| )(\d)(?:er|e) (\d{1,2}) [^0-9]{1,60}?note Turfin \d{1,3}/g, m, l = [];
+    while ((m = re.exec(t)) && l.length < 8) if (+m[1] === l.length + 1) l.push(+m[2]);
+    var n = l.length >= 4 && P.lire(l.join('-'));
+    return n || null;
+  }
+  function turfinArchive(html, date) {
+    var t = texte(html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' '));
+    if (!dateEcrite(t, date) || !/avant le départ/i.test(t)) return null;
+    var m = t.match(/Couverture 7 \(élargie\) (\d{1,2}(?:-\d{1,2}){6})/), n = m && P.lire(m[1]);
+    return n || null;
+  }
+  function turfinLien(html, date) {
+    var m = html.match(new RegExp('href="(/course/' + date + '/[a-z0-9-]+)"'));
+    return m ? 'https://turfin.fr' + m[1] : null;
+  }
   function cinq(l) { var n = P.lire(l.join('-')); return n && n.length === 5 ? n : null; }
   // La page doit porter la bonne date, sinon rien n'est retenu.
   function arriveeQuinturf(html, date) {
@@ -106,6 +126,13 @@
     async function continent() {
       if (pageContinent === undefined) pageContinent = await premier(['https://pmu-continent.blogspot.com/?m=1']);
       return pageContinent;
+    }
+    var pageHisto;
+    async function turfin(date, passe) {
+      if (!passe) { var h = await premier(['https://turfin.fr/pronostic/quinte-du-jour']); return h ? turfinJour(h, date) : null; }
+      if (pageHisto === undefined) pageHisto = await premier(['https://turfin.fr/pronostic/quinte/historique']);
+      var u = pageHisto && turfinLien(pageHisto, date), c = u ? await premier([u]) : null;
+      return c ? turfinArchive(c, date) : null;
     }
     async function premier(urls) {
       for (var i = 0; i < urls.length; i++) {
@@ -140,6 +167,15 @@
         var c = ptg && extraireCourse(ptg);
         if (c && !j.course) j.course = c;
       }
+      var deja = (j.sources || []).filter(function (s) { return s.id === 'turfin'; })[0];
+      if (!deja || (!passe && !commence)) {
+        var tf = await turfin(date, passe);
+        if (tf) {
+          j.sources = (j.sources || []).filter(function (s) { return s.id !== 'turfin'; }).concat([{ id: 'turfin', nom: 'Turfin', top: tf, statut: 'qualifiee' }]);
+          if (!deja) lus++;
+          journal.push(date + ' : Turfin ' + tf.join('-'));
+        }
+      }
       if (!j.arrivee) {
         var u = urlsArrivee(date), ha = await premier(u.a), hb = await premier(u.b);
         var x = ha ? arriveeQuinturf(ha, date) : null, y = hb ? arriveeTLR(hb, date) : null;
@@ -151,8 +187,8 @@
     out = P.figer(out, aujourd, maintenant);
     return { data: P.nettoyer(out), journal: journal, lus: lus };
   }
-  var HOTES = ['frequence-turf.fr', 'prono-turf-gratuit.fr', 'www.quinturf.fr', 'www.touslesresultats.com', 'pmu-continent.blogspot.com'];
+  var HOTES = ['frequence-turf.fr', 'prono-turf-gratuit.fr', 'www.quinturf.fr', 'www.touslesresultats.com', 'pmu-continent.blogspot.com', 'turfin.fr'];
   var api = { rechercher: rechercher, urlsRevue: urlsRevue, urlsPresse: urlsPresse, urlsArrivee: urlsArrivee, extraireRevue: extraireRevue,
-    extrairePresse: extrairePresse, extraireCourse: extraireCourse, extrairePmuc: extrairePmuc, arriveeQuinturf: arriveeQuinturf, arriveeTLR: arriveeTLR, HOTES: HOTES };
+    extrairePresse: extrairePresse, extraireCourse: extraireCourse, extrairePmuc: extrairePmuc, turfinJour: turfinJour, turfinArchive: turfinArchive, turfinLien: turfinLien, arriveeQuinturf: arriveeQuinturf, arriveeTLR: arriveeTLR, HOTES: HOTES };
   if (typeof module !== 'undefined') module.exports = api; else root.Collecte = api;
 })(this);

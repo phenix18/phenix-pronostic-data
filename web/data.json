@@ -177,6 +177,20 @@
       10
      ],
      "statut": "observation"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      13,
+      14,
+      5,
+      4,
+      6,
+      1,
+      11
+     ],
+     "statut": "qualifiee"
     }
    ],
    "arrivee": [
@@ -333,6 +347,20 @@
       9
      ],
      "statut": "observation"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      3,
+      11,
+      16,
+      13,
+      14,
+      10,
+      17
+     ],
+     "statut": "qualifiee"
     }
    ],
    "arrivee": [
@@ -474,6 +502,20 @@
       9
      ],
      "statut": "observation"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      3,
+      13,
+      12,
+      8,
+      16,
+      7,
+      10
+     ],
+     "statut": "qualifiee"
     }
    ],
    "arrivee": [
@@ -644,6 +686,20 @@
       9
      ],
      "statut": "observation"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      7,
+      1,
+      6,
+      11,
+      3,
+      8,
+      10
+     ],
+     "statut": "qualifiee"
     }
    ],
    "arrivee": [
@@ -824,6 +880,20 @@
       8
      ],
      "statut": "observation"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      11,
+      8,
+      2,
+      14,
+      3,
+      15,
+      9
+     ],
+     "statut": "qualifiee"
     }
    ],
    "arrivee": [
@@ -990,6 +1060,20 @@
       12
      ],
      "statut": "observation"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      8,
+      10,
+      4,
+      5,
+      12,
+      7,
+      11
+     ],
+     "statut": "qualifiee"
     }
    ],
    "testPmuc": {
@@ -1199,6 +1283,20 @@
       9
      ],
      "statut": "observation"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      2,
+      9,
+      1,
+      3,
+      10,
+      8,
+      12
+     ],
+     "statut": "qualifiee"
     }
    ],
    "arrivee": [
@@ -1405,6 +1503,20 @@
       5
      ],
      "statut": "observation"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      16,
+      10,
+      5,
+      7,
+      1,
+      12,
+      3
+     ],
+     "statut": "qualifiee"
     }
    ],
    "arrivee": [
@@ -1620,8 +1732,217 @@
       5
      ],
      "statut": "observation"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      10,
+      9,
+      12,
+      1,
+      6,
+      7,
+      4
+     ],
+     "statut": "qualifiee"
     }
+   ],
+   "arrivee": [
+    7,
+    10,
+    5,
+    12,
+    4
    ]
+  },
+  "2026-11-29": {
+   "course": {
+    "hippodrome": "Auteuil",
+    "code": "R1C6",
+    "nom": "Prix François de Ganay",
+    "type": "",
+    "distance": "",
+    "terrain": "",
+    "heure": "15:15",
+    "partants": 16
+   },
+   "sources": [
+    {
+     "id": "equidia",
+     "nom": "Equidia Notre Choix",
+     "top": [
+      7,
+      5,
+      11,
+      1,
+      3,
+      4,
+      9,
+      14
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "genybet",
+     "nom": "Geny / Presse (Genybet)",
+     "top": [
+      7,
+      2,
+      1,
+      5,
+      11,
+      6,
+      3,
+      8
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "canalturf",
+     "nom": "Canalturf",
+     "top": [
+      5,
+      11,
+      6,
+      14,
+      7,
+      4,
+      1,
+      8
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zoneturf",
+     "nom": "Zone-Turf",
+     "top": [
+      7,
+      5,
+      15,
+      11,
+      1,
+      14,
+      2,
+      6
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfoo",
+     "nom": "Turfoo",
+     "top": [
+      2,
+      1,
+      3,
+      6,
+      7,
+      5,
+      11,
+      14
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfomania",
+     "nom": "Turfomania",
+     "top": [
+      5,
+      3,
+      7,
+      1,
+      9,
+      8,
+      2,
+      6
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "ouestfrance",
+     "nom": "Ouest-France",
+     "top": [
+      7,
+      3,
+      11,
+      1,
+      5,
+      6,
+      2,
+      14
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "pmucontinent",
+     "nom": "PMU Continent (gratuit) Notre Choix",
+     "top": [
+      14,
+      1,
+      3,
+      2
+     ],
+     "statut": "qualifiee"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      7,
+      3,
+      5,
+      6,
+      11,
+      2,
+      1,
+      10
+     ],
+     "statut": "qualifiee"
+    }
+   ],
+   "testPmuc": {
+    "choix": [
+     14,
+     1,
+     3,
+     2
+    ],
+    "synthese": [
+     7,
+     5,
+     6,
+     11
+    ],
+    "tocards": [
+     4,
+     15
+    ]
+   },
+   "fige": {
+    "quand": "2026-11-29 06:21",
+    "nadiya": [],
+    "synthese": [
+     7,
+     5,
+     3,
+     1,
+     11,
+     2,
+     14,
+     6,
+     15
+    ],
+    "fusion": [
+     7,
+     5,
+     3,
+     1,
+     11,
+     2,
+     14,
+     6
+    ]
+   }
   }
  },
  "declares": {

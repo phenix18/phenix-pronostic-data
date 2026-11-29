@@ -1,7 +1,7 @@
 // Calculs Phenix : partagés par l'application, la construction et les tests.
 (function (root) {
   var TZ = 'Africa/Ouagadougou', SEUIL = 50, MIN_HISTO = 3;
-  var ATTENDUES = ['Canalturf','Equidia Notre Choix','Geny / Presse','Prono Turf Gratuit','Fréquence Turf','Turfoo','PMUB Canal','PMU Continent (gratuit)'];
+  var ATTENDUES = ['Canalturf','Equidia Notre Choix','Geny / Presse','Prono Turf Gratuit','Fréquence Turf','Turfoo','PMUB Canal','PMU Continent (gratuit)','Turfin'];
 
   function aujourdhui(d) {
     return new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).format(d || new Date());
@@ -339,7 +339,7 @@
     ['leparisien','Le Parisien','le parisien'],['neoturf','Néo Turf IA','n[ée]o[- ]?turf(?: ia)?'],['sudouest','Sud Ouest','sud[- ]ouest'],['alsace','L’Alsace','l[’\']alsace'],
     ['genybet','Geny / Presse (Genybet)','geny(?: ?bet| ?/ ?presse)?'],['turfoo','Turfoo','turfoo'],['europe1','Europe 1','europe ?1'],['zoneturf','Zone-Turf','zone[- ]?turf(?:\\.fr)?'],
     ['ouestfrance','Ouest-France','ouest[- ]france'],['turfomania','Turfomania','turfomania(?: \\([^)]*\\))?'],['rdj','Rue des Joueurs','rdj(?: \\([^)]*\\))?|rue des joueurs'],
-    ['ptg','Prono Turf Gratuit','prono[- ]turf[- ]gratuit'],['ft','Fréquence Turf','fr[ée]quence[- ]turf'],['pmucontinent','PMU Continent (gratuit) Notre Choix','pmu[- ]continent'],['pmubcanal','PMUB Canal','pmub(?: canal)?']];
+    ['ptg','Prono Turf Gratuit','prono[- ]turf[- ]gratuit'],['ft','Fréquence Turf','fr[ée]quence[- ]turf'],['pmucontinent','PMU Continent (gratuit) Notre Choix','pmu[- ]continent'],['pmubcanal','PMUB Canal','pmub(?: canal)?'],['turfin','Turfin','turfin']];
   function lireRevue(txt) {
     var sources = [], arrivee = [], ignorees = [];
     String(txt || '').slice(0, 5000).split(/\n/).forEach(function (brut) {
