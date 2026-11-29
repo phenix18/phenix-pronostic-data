@@ -56,6 +56,7 @@
         }).filter(function (s) { return s.id && s.nom && s.top.length; });
       }
       if (j.testPmuc) r.testPmuc = { choix: nums(j.testPmuc.choix, 8), synthese: nums(j.testPmuc.synthese, 8), tocards: nums(j.testPmuc.tocards, 4) };
+      if (j.fige && j.fige.fusion) r.fige = { quand: texte(j.fige.quand, 20), nadiya: nums(j.fige.nadiya), synthese: nums(j.fige.synthese, 20), fusion: nums(j.fige.fusion, 8) };
       var a = nums(j.arrivee, 5);
       if (a.length === 5) r.arrivee = a;
       out.jours[d] = r;
@@ -226,6 +227,88 @@
     return { dans8: top5, bases: prono.slice(0, 2).filter(function (n) { return arrivee.slice(0, 3).indexOf(n) >= 0; }).length };
   }
 
+  // Photo du pronostic AVANT le départ : le suivi juge ce qui était réellement affiché.
+  function figer(data, date, maintenant) {
+    var j = data.jours[date];
+    if (!j || j.arrivee || !j.course || !j.course.heure || maintenant >= j.course.heure) return data;
+    var a = analyser(data, date);
+    if (!a.fusion) return data;
+    j.fige = { quand: date + ' ' + maintenant, nadiya: completNadiya(j.nadiya), synthese: a.elargie.ok ? a.elargie.ordre : [], fusion: a.fusion.prono8 };
+    return data;
+  }
+
+  // Contrôleur à règles (aucune IA, aucune API) : vérifie que les méthodes sont appliquées, pas que le pronostic gagnera.
+  function controlerMethodes(data, date, a) {
+    a = a || analyser(data, date);
+    var j = data.jours[date] || {}, l = [], partants = (j.course && j.course.partants) || 0;
+    function note(etat, texteNote) { l.push({ etat: etat, texte: texteNote }); }
+    if (j.course && j.course.heure && j.course.hippodrome) note('ok', 'Course identifiée.'); else note('alerte', 'Course ou heure de départ inconnue.');
+    if (partants) {
+      var hors = a.sources.filter(function (s) { return s.top.some(function (n) { return n > partants; }); });
+      if (hors.length) note('erreur', 'Numéro supérieur aux ' + partants + ' partants : ' + hors.map(function (s) { return s.nom; }).join(', ') + '.');
+      else note('ok', 'Tous les numéros sont entre 1 et ' + partants + '.');
+    } else note('alerte', 'Nombre de partants inconnu : numéros non contrôlés.');
+    var nd = j.nadiya;
+    if (!nd) note('alerte', 'Nadiya MANQUANT : pronostic jamais définitif sans elle.');
+    else if (nd.base.length !== 2 || nd.pronos.length < 5 || !nd.surprise) note('erreur', 'Nadiya incomplète (2 bases, 5 pronos, 1 surprise).');
+    else {
+      var veille = Object.keys(data.jours).filter(function (d) { return d < date && data.jours[d].nadiya; }).sort().pop();
+      if (veille && completNadiya(data.jours[veille].nadiya).join() === completNadiya(nd).join()) note('erreur', 'Nadiya identique au ' + veille + ' : vérifie que c’est bien la vidéo du jour.');
+      else note('ok', 'Nadiya complète.');
+    }
+    if (a.sources.length >= 3) note('ok', a.sources.length + ' sources' + (a.sources.length > 10 ? ' (les 10 plus fiables sont retenues).' : '.'));
+    else note('alerte', a.sources.length + ' source(s) : minimum 3.');
+    var vus = {}, copies = [];
+    a.sources.forEach(function (s) {
+      if (s.top.length < 6) return;
+      var k = s.top.join();
+      if (vus[k]) copies.push(vus[k] + ' = ' + s.nom); else vus[k] = s.nom;
+    });
+    if (copies.length) note('alerte', 'Listes identiques (copie possible) : ' + copies.join(' ; ') + '.');
+    if (a.qualifiees.length >= 2) note('ok', a.qualifiees.length + ' sources qualifiées (seuil ' + SEUIL + ' %).');
+    else note('alerte', 'Moins de 2 sources qualifiées.');
+    if (a.elargie.ok) {
+      var pts = {};
+      a.sources.slice(0, 10).forEach(function (s) { for (var i = 0; i < Math.min(4, s.top.length); i++) pts[s.top[i]] = (pts[s.top[i]] || 0) + 4 - i; });
+      var juste = Object.keys(pts).length === a.elargie.classement.length && a.elargie.classement.every(function (x) { return pts[x.n] === x.pts; });
+      note(juste ? 'ok' : 'erreur', juste ? 'Points 4-3-2-1 recalculés : identiques.' : 'Points 4-3-2-1 différents au recalcul.');
+    }
+    if (a.fusion) {
+      var f = a.fusion.prono8, unique = f.every(function (n, i) { return f.indexOf(n) === i; });
+      if (f.length !== 8 || !unique) note('alerte', 'Fusion incomplète : ' + f.length + ' chevaux.');
+      if (nd && nd.surprise) note(f.indexOf(nd.surprise) >= 0 ? 'ok' : 'erreur', f.indexOf(nd.surprise) >= 0 ? 'Cheval surprise gardé.' : 'Cheval surprise éliminé : règle non respectée.');
+    }
+    if (j.arrivee) note('ok', 'Arrivée vérifiée.');
+    if (j.fige) note('ok', 'Pronostic figé avant le départ (' + j.fige.quand + ').');
+    else if (j.arrivee) note('alerte', 'Pas de pronostic figé avant le départ.');
+    var erreurs = l.filter(function (x) { return x.etat === 'erreur'; }).length, alertes = l.filter(function (x) { return x.etat === 'alerte'; }).length;
+    return { points: l, erreurs: erreurs, alertes: alertes, verdict: erreurs ? 'ERREUR À CORRIGER' : alertes ? 'À COMPLÉTER' : 'CONFORME' };
+  }
+
+  // Résultats réels par méthode sur les jours avec arrivée.
+  function suivi(data) {
+    var m = { nadiya: { nom: 'Nadiya' }, synthese: { nom: 'Synthèse' }, fusion: { nom: 'Fusion 8' } }, figes = 0, jours = 0;
+    Object.keys(m).forEach(function (k) { Object.assign(m[k], { jours: 0, trio: 0, quarte: 0, dans8: 0 }); });
+    Object.keys(data.jours).sort().forEach(function (d) {
+      var j = data.jours[d];
+      if (!j.arrivee || !listeSources(j).length) return;
+      var p = j.fige;
+      if (p) figes++;
+      else {
+        var a = analyser(data, d);
+        p = { nadiya: completNadiya(j.nadiya), synthese: a.elargie.ok ? a.elargie.ordre : [], fusion: a.fusion ? a.fusion.prono8 : [] };
+      }
+      jours++;
+      Object.keys(m).forEach(function (k) {
+        var t = p[k] || [], x = m[k];
+        if (t.length < 4) return;
+        function bons(n) { return t.slice(0, n).filter(function (c) { return j.arrivee.indexOf(c) >= 0; }).length; }
+        x.jours++; if (bons(3) >= 2) x.trio++; if (bons(4) >= 3) x.quarte++; x.dans8 += bons(8);
+      });
+    });
+    return { jours: jours, figes: figes, methodes: [m.nadiya, m.synthese, m.fusion] };
+  }
+
   var MOTS = { un:1, deux:2, trois:3, quatre:4, cinq:5, six:6, sept:7, huit:8, neuf:9, dix:10, onze:11, douze:12, treize:13, quatorze:14, quinze:15, seize:16,
     one:1, two:2, three:3, four:4, five:5, seven:7, eight:8, nine:9, ten:10, eleven:11, twelve:12, thirteen:13, fourteen:14, fifteen:15, sixteen:16 };
   // Lit une transcription à partir du mot "base". Le résultat doit toujours être relu.
@@ -284,6 +367,6 @@
 
   var api = { lireRevue: lireRevue, TZ: TZ, SEUIL: SEUIL, aujourdhui: aujourdhui, heure: heure, dateLongue: dateLongue, lire: lire, nettoyer: nettoyer,
     fusionnerDonnees: fusionnerDonnees, completNadiya: completNadiya, listeSources: listeSources, fiabilites: fiabilites, echelle: echelle,
-    analyser: analyser, mises: mises, score: score, extraireNadiya: extraireNadiya, lireNadiyaCourt: lireNadiyaCourt };
+    analyser: analyser, mises: mises, score: score, extraireNadiya: extraireNadiya, lireNadiyaCourt: lireNadiyaCourt, figer: figer, controlerMethodes: controlerMethodes, suivi: suivi };
   if (typeof module !== 'undefined') module.exports = api; else root.Phenix = api;
 })(this);

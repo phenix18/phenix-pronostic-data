@@ -71,9 +71,22 @@
       ligne('Quarté régulier', a.reguliers.length ? n(a.reguliers.slice(0, 4)) : 'aucun') +
       ligne('Apprentissage', a.apprentissage.length ? n(a.apprentissage) : 'pas assez d’historique'));
   }
-  function principal(a, unite) {
+  function controle(a, data) {
+    var c = P.controlerMethodes(data, a.date, a), signe = { ok: '✔', alerte: '⚠', erreur: '✖' };
+    return carte('premium', 'CONTRÔLE DES MÉTHODES', '<p><span class="badge ' + (c.verdict === 'CONFORME' ? 'vert' : 'orange') + '">' + c.verdict + '</span></p>' +
+      c.points.map(function (x) { return '<p>' + signe[x.etat] + ' ' + e(x.texte) + '</p>'; }).join('') +
+      '<p><small>Contrôle des règles de calcul. Il ne garantit aucun résultat.</small></p>');
+  }
+  function suivi(data) {
+    var s = P.suivi(data);
+    return carte('premium', 'SUIVI DES MÉTHODES', (s.jours ? s.methodes.map(function (x) {
+      return '<div class="source"><b>' + x.nom + '</b>' + (x.jours ? '<br>Trio (2 sur 3) : ' + x.trio + '/' + x.jours + ' · Quarté (3 sur 4) : ' + x.quarte + '/' + x.jours +
+        '<br>Chevaux de l’arrivée dans les 8 : ' + (x.dans8 / x.jours).toFixed(1).replace('.', ',') + ' sur 5' : '<br>Pas encore de données') + '</div>';
+    }).join('') : '<p>Aucune arrivée vérifiée.</p>') + '<p><small>' + s.figes + ' jour(s) sur ' + s.jours + ' figé(s) avant le départ ; les autres sont reconstitués après coup (indicatif).</small></p>');
+  }
+  function principal(a, unite, data) {
     return bandeau(a) + fusion(a) + synth(a.qualifiee, 'blanc', 'SYNTHÈSE QUALIFIÉE ' + P.SEUIL + ' %') +
-      synth(a.elargie, 'bleu', 'SYNTHÈSE ÉLARGIE' + (a.elargie.ok ? ' ' + a.elargie.nb + ' SOURCES' : '')) + fiables(a) + sources(a) + mises(a, unite) + methodes(a);
+      synth(a.elargie, 'bleu', 'SYNTHÈSE ÉLARGIE' + (a.elargie.ok ? ' ' + a.elargie.nb + ' SOURCES' : '')) + fiables(a) + sources(a) + mises(a, unite) + methodes(a) + (data ? controle(a, data) + suivi(data) : '');
   }
   var api = { principal: principal, e: e, n: n, carte: carte, ligne: ligne };
   if (typeof module !== 'undefined') module.exports = api; else root.Vue = api;

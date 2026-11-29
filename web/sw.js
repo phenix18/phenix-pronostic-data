@@ -1,5 +1,5 @@
 // Hors ligne : réseau d'abord, cache en secours.
-var CACHE = 'phenix-3.8';
+var CACHE = 'phenix-3.9';
 var F = ['./', 'index.html', 'styles.css', 'config.js', 'cle.js', 'data.js', 'core.js', 'collecte.js', 'licence.js', 'vue.js', 'app.js', 'manifest.webmanifest', 'icon-192.png'];
 self.addEventListener('install', function (e) { e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(F); })); self.skipWaiting(); });
 self.addEventListener('activate', function (e) { e.waitUntil(caches.keys().then(function (k) { return Promise.all(k.filter(function (x) { return x !== CACHE; }).map(function (x) { return caches.delete(x); })); })); });

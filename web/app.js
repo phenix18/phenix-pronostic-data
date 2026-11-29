@@ -14,7 +14,7 @@
   function rendre() {
     recharger();
     var a = P.analyser(data, date);
-    $('principal').innerHTML = V.principal(a, unite);
+    $('principal').innerHTML = V.principal(a, unite, data);
     document.body.classList.toggle('verrou', !etat.actif);
     $('verrou').hidden = etat.actif;
     $('licence-etat').textContent = etat.texte;

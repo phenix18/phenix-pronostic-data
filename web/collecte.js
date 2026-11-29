@@ -66,8 +66,18 @@
     return sources;
   }
   function extraireCourse(html) {
-    var m = texte(html).match(/Hippodrome de ([^-–]{2,40}?) [-–] (Prix [^-–]{2,60}?) [-–] Quinté du .{0,60}?réunion PMU n[º°o]\s?(\d+), course n[º°o]\s?(\d+) à (\d{1,2})h(\d\d) [-–] (\d{1,2}) partants/i);
+    var m = texte(html).match(/Hippodrome (?:de |d[’'])([^-–]{2,40}?) [-–] (Prix [^-–]{2,60}?) [-–] Quinté du .{0,60}?réunion PMU n[º°o]\s?(\d+), course n[º°o]\s?(\d+) à (\d{1,2})h(\d\d) [-–] (\d{1,2}) partants/i);
     return m ? { hippodrome: m[1].trim(), nom: m[2].trim(), code: 'R' + m[3] + 'C' + m[4], heure: m[5].padStart(2, '0') + ':' + m[6], partants: +m[7], type: '', distance: '', terrain: '' } : null;
+  }
+  // PMU Continent : partie GRATUITE seulement (« Notre Choix »), jamais les sections abonnés.
+  function extrairePmuc(html, date) {
+    var t = texte(html), p = date.split('-'), i = t.search(new RegExp('COURSE DU \\S+ ' + p[2] + '/' + p[1] + '/' + p[0], 'i'));
+    if (i < 0) return null;
+    var bloc = t.slice(i + 9), fin = bloc.search(/COURSE DU |PRONOSTICS GAGNANTS/i);
+    bloc = fin < 0 ? bloc.slice(0, 600) : bloc.slice(0, fin);
+    function liste(re) { var m = bloc.match(re), n = m && P.lire(m[1]); return n && n.length ? n : []; }
+    var r = { choix: liste(/Notre Choix\s*:\s*([\d\s-]*\d)/i), synthese: liste(/La Synth[èe]se\s*:\s*([\d\s-]*\d)/i), tocards: liste(/Tocards du jour\s*:\s*([\d\s-]*\d)/i) };
+    return r.choix.length ? r : null;
   }
   function cinq(l) { var n = P.lire(l.join('-')); return n && n.length === 5 ? n : null; }
   // La page doit porter la bonne date, sinon rien n'est retenu.
@@ -92,6 +102,11 @@
   async function rechercher(data, telecharger, options) {
     var o = options || {}, aujourd = o.date || P.aujourdhui(), maintenant = o.heure || P.heure();
     var out = P.nettoyer(data), journal = [], lus = 0;
+    var pageContinent;
+    async function continent() {
+      if (pageContinent === undefined) pageContinent = await premier(['https://pmu-continent.blogspot.com/?m=1']);
+      return pageContinent;
+    }
     async function premier(urls) {
       for (var i = 0; i < urls.length; i++) {
         var h = null;
@@ -108,6 +123,11 @@
         var a = ft ? extraireRevue(ft) : [], b = ptg ? extrairePresse(ptg) : [];
         var ecarts = b.filter(function (s) { return a.some(function (x) { return x.id === s.id && x.top.slice(0, 4).join() !== s.top.slice(0, 4).join(); }); });
         var neuves = a.concat(b.filter(function (s) { return !a.some(function (x) { return x.id === s.id; }); }));
+        var pc = await continent(), gratuit = pc ? extrairePmuc(pc, date) : null;
+        if (gratuit) {
+          j.testPmuc = passe || commence ? j.testPmuc || gratuit : gratuit;
+          neuves.push({ id: 'pmucontinent', nom: 'PMU Continent (gratuit) Notre Choix', top: gratuit.choix, statut: 'qualifiee' });
+        }
         if (neuves.length) {
           var anciennes = j.sources || [];
           j.sources = anciennes.map(function (s) {
@@ -128,10 +148,11 @@
       }
       if (Object.keys(j).length) out.jours[date] = j;
     }
+    out = P.figer(out, aujourd, maintenant);
     return { data: P.nettoyer(out), journal: journal, lus: lus };
   }
-  var HOTES = ['frequence-turf.fr', 'prono-turf-gratuit.fr', 'www.quinturf.fr', 'www.touslesresultats.com'];
+  var HOTES = ['frequence-turf.fr', 'prono-turf-gratuit.fr', 'www.quinturf.fr', 'www.touslesresultats.com', 'pmu-continent.blogspot.com'];
   var api = { rechercher: rechercher, urlsRevue: urlsRevue, urlsPresse: urlsPresse, urlsArrivee: urlsArrivee, extraireRevue: extraireRevue,
-    extrairePresse: extrairePresse, extraireCourse: extraireCourse, arriveeQuinturf: arriveeQuinturf, arriveeTLR: arriveeTLR, HOTES: HOTES };
+    extrairePresse: extrairePresse, extraireCourse: extraireCourse, extrairePmuc: extrairePmuc, arriveeQuinturf: arriveeQuinturf, arriveeTLR: arriveeTLR, HOTES: HOTES };
   if (typeof module !== 'undefined') module.exports = api; else root.Collecte = api;
 })(this);
