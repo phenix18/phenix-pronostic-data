@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "notes": "Phenix - Pronostics v1.4 : methode Nadiya + Base, calendrier, consensus",
+  "version": "1.5.0",
+  "notes": "Phenix 1.5 : 2 pronostics (matin + derniere minute), fiabilite mesuree, 3 methodes comparees, les 2-3 derniers, assistant, observations, partage signe, design anime",
   "android": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics.apk",
   "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe"
 }
