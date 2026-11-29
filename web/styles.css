@@ -1,0 +1,37 @@
+:root{color-scheme:only light}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#fff;color:#000;font:17px/1.4 system-ui,Roboto,Arial,sans-serif}
+body{overflow-x:hidden;overflow-wrap:anywhere}
+header,main,footer{max-width:760px;margin:0 auto;padding:8px 12px}
+h1{margin:4px 0;font-size:1.5rem}
+h2{margin:0 0 8px;font-size:1.15rem}
+h3{margin:12px 0 4px;font-size:1rem}
+p{margin:6px 0}
+.carte{border:2px solid #000;border-radius:12px;padding:12px;margin:0 0 12px;background:#fff}
+.jaune{background:#ffe45c}
+.bleu{background:#dcefff}
+.date{font-size:1.25rem;font-weight:700}
+.gros{font-size:2rem;font-weight:800}
+.badge{display:inline-block;border:2px solid #000;border-radius:6px;padding:2px 10px;font-weight:800}
+.vert{background:#8ee59a}.orange{background:#ffb347}
+.boules{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:8px 0 12px}
+.boules i{font-style:normal;font-weight:900;font-size:2.4rem;text-align:center;background:#fff;border:3px solid #000;border-radius:12px;padding:6px 0}
+.boules i.piege{border-style:dashed}
+.ligne{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #0002;padding:4px 0;margin:0}
+.ligne b{text-align:right}
+.scores span{display:inline-block;margin:0 10px 4px 0}
+.source{border-bottom:1px solid #0003;padding:8px 0}
+.alerte{font-weight:700;margin-top:10px}
+button,input,select,textarea{font:inherit;color:#000;background:#fff;border:2px solid #000;border-radius:8px;padding:10px;max-width:100%}
+button{font-weight:700;cursor:pointer}
+button.actif{background:#000;color:#fff}
+input:not([type=checkbox]),textarea,select{width:100%;margin:4px 0}
+textarea{min-height:90px}
+label{display:block;margin-top:6px}
+.choix{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}
+.id{font:800 1.4rem monospace;user-select:all}
+em{font-style:normal;font-weight:800;font-size:.75rem;border:1px solid #000;border-radius:4px;padding:0 4px}
+code{background:#f1f1f1;padding:1px 4px}
+ul{padding-left:18px;margin:6px 0}
+[hidden]{display:none!important}
+body.verrou .premium{display:none}

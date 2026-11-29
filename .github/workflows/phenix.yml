@@ -1,0 +1,37 @@
+name: Phenix - mise à jour
+on:
+  schedule:
+    - cron: '7 7,9,11,13,16,19 * * *'   # UTC = heure de Ouagadougou
+  workflow_dispatch:
+    inputs:
+      date: { description: 'Date AAAA-MM-JJ (vide = aujourd’hui)', required: false }
+      nadiya: { description: 'Nadiya : 8 numéros (facultatif)', required: false }
+      arrivee: { description: 'Arrivée : 5 numéros (facultatif)', required: false }
+permissions:
+  contents: write
+concurrency:
+  group: phenix
+  cancel-in-progress: false
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Reprendre les données de la branche « donnees »
+        run: |
+          if git fetch --depth=1 origin donnees; then git checkout -B donnees FETCH_HEAD; git checkout "$GITHUB_SHA" -- outils web ':!web/data.json'; git reset -q
+          else git checkout -B donnees; fi
+      - name: Relever les pronostics
+        run: node outils/collecter.mjs
+        env:
+          DATE: ${{ inputs.date }}
+          NADIYA: ${{ inputs.nadiya }}
+          ARRIVEE: ${{ inputs.arrivee }}
+      - name: Enregistrer
+        run: |
+          git config user.name phenix-robot
+          git config user.email phenix-robot@users.noreply.github.com
+          git add web/data.json
+          git diff --cached --quiet || { git commit -m "Phenix : mise à jour $(date -u +%F)"; git push origin donnees; }

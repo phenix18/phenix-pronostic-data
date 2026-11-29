@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#ffffff">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https:; style-src 'self'; script-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'">
+<title>Phenix - Pronostics</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+</head>
+<body>
+<header><h1>Phenix - Pronostics</h1><small>Quinté+ · anciennement LONAB · heure de Ouagadougou</small></header>
+<main>
+<section class="carte jaune" id="verrou" hidden><h2>Abonnement requis</h2><p>Les pronostics sont masqués. Active ta licence dans la carte « Licence » plus bas.</p></section>
+<p><button type="button" id="b-actualiser">Mise à jour : sources + synthèse</button> <span id="maj-msg" role="status"></span></p>
+<section class="carte premium"><h2>Nadiya du jour (30 secondes)</h2>
+<p><a href="https://www.youtube.com/@nadiya-t1c" target="_blank" rel="noopener">Regarder la vidéo de Nadiya</a> <small>(publiée la veille au soir ; à saisir avant 10h ; lundi : réservée à ses membres)</small></p>
+<label>Date de la course<input id="n-date" type="date"></label>
+<input id="n-court" inputmode="text" placeholder="2 bases, 5 pronos, surprise : 12-1 / 10-3-6-9-15 / 4">
+<button type="button" id="b-nadiya">Enregistrer Nadiya</button><p id="n-msg" role="status"></p></section>
+<div id="principal"><!--PRINCIPAL--></div>
+
+<section class="carte premium"><h2>Solution sources manquantes</h2><div id="manquantes"></div></section>
+
+<section class="carte premium"><h2>Vérification 30 min</h2>
+<p><small>Tant que l’application est ouverte, jusqu’à l’heure de la course.</small></p>
+<label>Adresse de mise à jour (data.json)<input id="url" type="url" placeholder="https://.../data.json"></label>
+<button type="button" id="b-sync">Git Update : mettre à jour maintenant</button>
+<ul id="journal"></ul></section>
+
+<section class="carte"><h2>Apprentissage (après course, 20h / 21h)</h2><div id="apprentissage"></div></section>
+
+<section class="carte premium"><h2>Saisie MANUEL</h2>
+<label>Date de la course<input id="s-date" type="date"></label>
+<h3>Course</h3>
+<input id="c-hippo" placeholder="Hippodrome"><input id="c-code" placeholder="Code (R1C4)"><input id="c-nom" placeholder="Nom du prix">
+<select id="c-type"><option value="">Type</option><option>Attelé</option><option>Monté</option><option>Plat</option><option>Haies</option><option>Steeple</option></select>
+<input id="c-dist" placeholder="Distance"><input id="c-terrain" placeholder="Terrain"><input id="c-partants" inputmode="numeric" placeholder="Nombre de partants"><label>Heure<input id="c-heure" type="time"></label>
+<h3>Nadiya</h3>
+<textarea id="transcription" placeholder="Coller la transcription de la vidéo"></textarea>
+<button type="button" id="b-extraire">Extraire les numéros</button>
+<input id="s-base" placeholder="Base (2) ex : 11-8"><input id="s-pronos" placeholder="Pronos ex : 10-5-7-4-14"><input id="s-surprise" placeholder="Surprise (1)">
+<h3>Autre source</h3>
+<input id="s-source" placeholder="Nom (ex : Canalturf)"><input id="s-top" placeholder="Sélection dans l’ordre ex : 4-8-5-10">
+<label><input id="s-obs" type="checkbox"> En observation (synthèse élargie seulement)</label>
+<h3>Arrivée officielle</h3>
+<input id="s-arrivee" placeholder="5 numéros ex : 5-4-6-13-9">
+<p><button type="button" id="b-saisir">Enregistrer</button></p><p id="s-msg" role="status"></p></section>
+
+<section class="carte"><h2>Arrivée</h2><p id="arrivee-etat">À vérifier</p><p><small>L’arrivée vient de la mise à jour ou de la saisie manuelle. Jamais inventée.</small></p></section>
+
+<section class="carte premium"><h2>Coller la revue de presse</h2>
+<p><small>Une source par ligne, ex : <code>Equidia 5-4-11-8</code>. Ligne <code>Arrivée 5-4-6-13-9</code> pour une course passée.</small></p>
+<label>Date de la course<input id="r-date" type="date"></label>
+<textarea id="r-texte" placeholder="Canalturf 5-11-4-8-3&#10;Turfoo 10-8-3-12"></textarea>
+<button type="button" id="b-revue">Lire et enregistrer</button><p id="r-msg" role="status"></p></section>
+
+<section class="carte premium"><h2>Demande sites manquants / import</h2>
+<p>Envoie à ton vendeur la source qui manque. Pour recevoir un bulletin, colle-le ici.</p>
+<textarea id="import" placeholder="Coller le bulletin (JSON)"></textarea>
+<button type="button" id="b-import">Importer</button> <button type="button" id="b-export">Afficher mes données</button>
+<p id="i-msg" role="status"></p><textarea id="export" readonly hidden></textarea></section>
+
+<section class="carte"><h2>Calendrier</h2><input id="choix-date" type="date"><div class="choix" id="jours"></div></section>
+
+<section class="carte"><h2>Licence</h2>
+<p id="licence-etat">Vérification de la licence…</p>
+<p>Identifiant appareil :</p><p class="id" id="appareil">…</p>
+<div id="tarifs"></div><p id="paiement"></p>
+<textarea id="code" placeholder="Coller le code PHENIX-..." autocapitalize="characters" spellcheck="false"></textarea>
+<button type="button" id="b-activer">Activer</button><p id="l-msg" role="status"></p></section>
+<noscript><p>Active JavaScript pour la mise à jour et la licence.</p></noscript>
+</main>
+<footer><p><b>Aucun gain garanti.</b> Réservé aux adultes. Joue avec modération.</p></footer>
+<script src="config.js"></script><script src="cle.js"></script><script src="data.js"></script><script src="core.js"></script><script src="collecte.js"></script><script src="licence.js"></script><script src="vue.js"></script><script src="app.js"></script>
+</body>
+</html>

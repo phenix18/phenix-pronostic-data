@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#ffffff">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https:; style-src 'self'; script-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'">
+<title>Phenix - Pronostics</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+</head>
+<body>
+<header><h1>Phenix - Pronostics</h1><small>Quinté+ · anciennement LONAB · heure de Ouagadougou</small></header>
+<main>
+<section class="carte jaune" id="verrou" hidden><h2>Abonnement requis</h2><p>Les pronostics sont masqués. Active ta licence dans la carte « Licence » plus bas.</p></section>
+<p><button type="button" id="b-actualiser">Mise à jour : sources + synthèse</button> <span id="maj-msg" role="status"></span></p>
+<section class="carte premium"><h2>Nadiya du jour (30 secondes)</h2>
+<p><a href="https://www.youtube.com/@nadiya-t1c" target="_blank" rel="noopener">Regarder la vidéo de Nadiya</a> <small>(publiée la veille au soir ; à saisir avant 10h ; lundi : réservée à ses membres)</small></p>
+<label>Date de la course<input id="n-date" type="date"></label>
+<input id="n-court" inputmode="text" placeholder="2 bases, 5 pronos, surprise : 12-1 / 10-3-6-9-15 / 4">
+<button type="button" id="b-nadiya">Enregistrer Nadiya</button><p id="n-msg" role="status"></p></section>
+<div id="principal"><section class="carte bandeau"><p class="date">Samedi 28 novembre 2026</p><p>Vincennes R1C4 · 15:15 · 16 partants</p><p>Prix d’Oraison</p><p><span class="badge vert">DÉFINITIF</span></p></section><section class="carte jaune premium"><h2>PRONOSTIC FINAL FUSION</h2><div class="boules"><i>10</i><i>7</i><i>9</i><i>12</i><i>1</i><i>3</i><i class="piege">4</i><i>15</i></div><p class="ligne"><span>Base Trio</span><b>10 - 7 - 9</b></p><p class="ligne"><span>Base Quarté</span><b>10 - 7 - 9 - 12</b></p><p class="ligne"><span>Base Or</span><b>10 <small>(1er ou 2e dans 8/13 sources)</small></b></p><p class="ligne"><span>Base Argent</span><b>7</b></p><p class="ligne"><span>Couplé</span><b>10 - 7</b></p><p class="ligne"><span>Trio en 4</span><b>10 - 7 - 9 - 12</b></p><p class="ligne"><span>Quarté en 5</span><b>10 - 7 - 9 - 12 - 1</b></p><p class="ligne"><span>Tiercé base</span><b>Base 10 + 7 - 9 - 12 - 1</b></p><p class="ligne"><span>Piège (gardé)</span><b>4</b></p><p class="alerte">Analyse, pas certitude. Aucun gain garanti.</p></section><section class="carte blanc premium"><h2>SYNTHÈSE QUALIFIÉE 50 %</h2><p class="ligne"><span>Trio</span><b>7 - 10 - 9</b></p><p class="ligne"><span>Quarté</span><b>7 - 10 - 9 - 12</b></p><p class="scores"><span>n°7 : <b>12</b> pts</span><span>n°10 : <b>11</b> pts</span><span>n°9 : <b>9</b> pts</span><span>n°12 : <b>8</b> pts</span><span>n°1 : <b>7</b> pts</span><span>n°3 : <b>2</b> pts</span><span>n°4 : <b>1</b> pts</span></p><p><small>5 sources : Nadiya (Méthode 1), L’Alsace, Equidia Notre Choix, Le Parisien, Néo Turf IA</small></p></section><section class="carte bleu premium"><h2>SYNTHÈSE ÉLARGIE 10 SOURCES <small>PROVISOIRE</small></h2><p class="ligne"><span>Trio</span><b>10 - 7 - 9</b></p><p class="ligne"><span>Quarté</span><b>10 - 7 - 9 - 12</b></p><p class="scores"><span>n°10 : <b>26</b> pts</span><span>n°7 : <b>23</b> pts</span><span>n°9 : <b>17</b> pts</span><span>n°12 : <b>14</b> pts</span><span>n°1 : <b>12</b> pts</span><span>n°3 : <b>4</b> pts</span><span>n°4 : <b>2</b> pts</span><span>n°15 : <b>2</b> pts</span></p><p><small>10 sources : Nadiya (Méthode 1), L’Alsace, Equidia Notre Choix, Le Parisien, Néo Turf IA, Canalturf, Turfoo, Ouest-France, Zone-Turf, Geny / Presse (Genybet)</small></p></section><section class="carte premium"><h2>SOURCES LES PLUS FIABLES</h2><p class="ligne"><span>L’Alsace <small>(3 courses)</small></span><b>66.7 % MOYEN +</b></p><p class="ligne"><span>Equidia Notre Choix <small>(8 courses)</small></span><b>50 % LIMITE</b></p><p class="ligne"><span>Le Parisien <small>(3 courses)</small></span><b>50 % LIMITE</b></p><p class="ligne"><span>Néo Turf IA <small>(3 courses)</small></span><b>50 % LIMITE</b></p><p class="ligne"><span>Rue des Joueurs <small>(5 courses)</small></span><b>40 % ÉLIMINÉ</b></p><p class="ligne"><span>Canalturf <small>(7 courses)</small></span><b>35.7 % ÉLIMINÉ</b></p><p class="ligne"><span>Turfoo <small>(8 courses)</small></span><b>25 % ÉLIMINÉ</b></p><p class="ligne"><span>ZEturf <small>(6 courses)</small></span><b>25 % ÉLIMINÉ</b></p><p class="ligne"><span>Europe 1 <small>(4 courses)</small></span><b>25 % ÉLIMINÉ</b></p><p class="ligne"><span>Ouest-France <small>(7 courses)</small></span><b>21.4 % ÉLIMINÉ</b></p><p class="ligne"><span>Geny / Presse (Genybet) <small>(6 courses)</small></span><b>16.7 % ÉLIMINÉ</b></p><p class="ligne"><span>Zone-Turf <small>(6 courses)</small></span><b>16.7 % ÉLIMINÉ</b></p><p class="ligne"><span>Nadiya (Méthode 1) <small>(3 courses)</small></span><b>16.7 % ÉLIMINÉ</b></p><p class="ligne"><span>Turfomania <small>(7 courses)</small></span><b>7.1 % ÉLIMINÉ</b></p><p><small>Mesure sur peu de courses : elle peut vite changer.</small></p></section><section class="carte premium"><h2>TOUTES LES SOURCES</h2><div class="source"><b>Nadiya (Méthode 1)</b> <small>QUALIFIÉE</small><br><small>Global 16.7 % ÉLIMINÉ (calculé)</small><br><small>Mesuré sur 3 j : Trio 33 % · Quarté 0 %</small><br>Trio : 12 - 1 - 10<br>Quarté : 12 - 1 - 10 - 3<br><small>Sélection : 12 - 1 - 10 - 3 - 6 - 9 - 15 - 4</small></div><div class="source"><b>L’Alsace</b> <small>QUALIFIÉE</small><br><small>Global 66.7 % MOYEN + (calculé)</small><br><small>Mesuré sur 3 j : Trio 67 % · Quarté 67 %</small><br>Trio : 9 - 1 - 7<br>Quarté : 9 - 1 - 7 - 3<br><small>Sélection : 9 - 1 - 7 - 3 - 8 - 10 - 6 - 15</small></div><div class="source"><b>Equidia Notre Choix</b> <small>QUALIFIÉE</small><br><small>Global 50 % LIMITE (calculé)</small><br><small>Mesuré sur 8 j : Trio 63 % · Quarté 38 %</small><br>Trio : 7 - 10 - 12<br>Quarté : 7 - 10 - 12 - 9<br><small>Sélection : 7 - 10 - 12 - 9 - 1 - 15 - 4 - 5</small></div><div class="source"><b>Le Parisien</b> <small>QUALIFIÉE</small><br><small>Global 50 % LIMITE (calculé)</small><br><small>Mesuré sur 3 j : Trio 67 % · Quarté 33 %</small><br>Trio : 10 - 7 - 12<br>Quarté : 10 - 7 - 12 - 4<br><small>Sélection : 10 - 7 - 12 - 4 - 9 - 3 - 1 - 11</small></div><div class="source"><b>Néo Turf IA</b> <small>QUALIFIÉE</small><br><small>Global 50 % LIMITE (calculé)</small><br><small>Mesuré sur 3 j : Trio 67 % · Quarté 33 %</small><br>Trio : 9 - 7 - 10<br>Quarté : 9 - 7 - 10 - 1<br><small>Sélection : 9 - 7 - 10 - 1 - 11 - 12 - 16 - 3</small></div><div class="source"><b>Canalturf</b> <small>hors qualifiée</small><br><small>Global 35.7 % ÉLIMINÉ (calculé)</small><br><small>Mesuré sur 7 j : Trio 57 % · Quarté 14 %</small><br>Trio : 9 - 12 - 3<br>Quarté : 9 - 12 - 3 - 1<br><small>Sélection : 9 - 12 - 3 - 1 - 15 - 10 - 4 - 6</small></div><div class="source"><b>Turfoo</b> <small>hors qualifiée</small><br><small>Global 25 % ÉLIMINÉ (calculé)</small><br><small>Mesuré sur 8 j : Trio 38 % · Quarté 13 %</small><br>Trio : 10 - 12 - 9<br>Quarté : 10 - 12 - 9 - 7<br><small>Sélection : 10 - 12 - 9 - 7 - 4 - 14 - 13 - 1</small></div><div class="source"><b>Ouest-France</b> <small>hors qualifiée</small><br><small>Global 21.4 % ÉLIMINÉ (calculé)</small><br><small>Mesuré sur 7 j : Trio 29 % · Quarté 14 %</small><br>Trio : 7 - 10 - 1<br>Quarté : 7 - 10 - 1 - 9<br><small>Sélection : 7 - 10 - 1 - 9 - 12 - 15 - 4 - 3</small></div><div class="source"><b>Zone-Turf</b> <small>hors qualifiée</small><br><small>Global 16.7 % ÉLIMINÉ (calculé)</small><br><small>Mesuré sur 6 j : Trio 33 % · Quarté 0 %</small><br>Trio : 10 - 7 - 15<br>Quarté : 10 - 7 - 15 - 9<br><small>Sélection : 10 - 7 - 15 - 9 - 4 - 12 - 1 - 6</small></div><div class="source"><b>Geny / Presse (Genybet)</b> <small>hors qualifiée</small><br><small>Global 16.7 % ÉLIMINÉ (calculé)</small><br><small>Mesuré sur 6 j : Trio 17 % · Quarté 17 %</small><br>Trio : 10 - 7 - 1<br>Quarté : 10 - 7 - 1 - 4<br><small>Sélection : 10 - 7 - 1 - 4 - 12 - 3 - 9 - 14</small></div><div class="source"><b>Turfomania</b> <small>hors qualifiée</small><br><small>Global 7.1 % ÉLIMINÉ (calculé)</small><br><small>Mesuré sur 7 j : Trio 14 % · Quarté 0 %</small><br>Trio : 1 - 7 - 9<br>Quarté : 1 - 7 - 9 - 10<br><small>Sélection : 1 - 7 - 9 - 10 - 13 - 12 - 6 - 15</small></div><div class="source"><b>Rédaction Equidia</b> <small>hors qualifiée</small><br><small>OBSERVATION (2 jours vérifiés, il en faut 3)</small><br><small>Mesuré sur 2 j : Trio 50 % · Quarté 50 %</small><br>Trio : 10 - 7 - 4<br>Quarté : 10 - 7 - 4 - 12<br><small>Sélection : 10 - 7 - 4 - 12 - 9 - 1 - 15 - 6</small></div><div class="source"><b>Sud Ouest</b> <small>hors qualifiée</small><br><small>OBSERVATION (2 jours vérifiés, il en faut 3)</small><br><small>Mesuré sur 2 j : Trio 50 % · Quarté 50 %</small><br>Trio : 10 - 7 - 1<br>Quarté : 10 - 7 - 1 - 4<br><small>Sélection : 10 - 7 - 1 - 4 - 12 - 3 - 9 - 5</small></div><p><small>MANQUANT : Prono Turf Gratuit, Fréquence Turf, PMUB Canal, PMU Continent (gratuit)</small></p></section><section class="carte premium"><h2>MISES 500 F par combinaison</h2><div class="choix"><button type="button" data-mise="300">300 F</button><button type="button" data-mise="500" class="actif">500 F</button><button type="button" data-mise="1000">1000 F</button></div><p class="ligne"><span>Couplé <small>(1 combi.)</small></span><b>500 F</b></p><p class="ligne"><span>Trio en 4 <small>(4 combi.)</small></span><b>2 000 F</b></p><p class="ligne"><span>Quarté en 5 <small>(5 combi.)</small></span><b>2 500 F</b></p><p class="ligne"><span>Tiercé base 10 <small>(6 combi.)</small></span><b>3 000 F</b></p><p class="ligne"><span>Couplé + Trio <small>(5 combi.)</small></span><b>2 500 F</b></p><p class="alerte">Aucun gain garanti. Joue selon ton budget.</p></section><section class="carte premium"><h2>MÉTHODES</h2><p class="ligne"><span>Méthode 1 Nadiya</span><b>12 - 1 - 10 - 3 - 6 - 9 - 15 - 4</b></p><p class="ligne"><span>Bases / Surprise</span><b>12 - 1 / 4</b></p><p class="ligne"><span>Base validée</span><b>12 - 1</b></p><p class="ligne"><span>Quarté régulier</span><b>7 - 10 - 9 - 12</b></p><p class="ligne"><span>Apprentissage</span><b>10 - 7 - 9 - 1 - 12 - 4 - 3 - 15</b></p></section></div>
+
+<section class="carte premium"><h2>Solution sources manquantes</h2><div id="manquantes"></div></section>
+
+<section class="carte premium"><h2>Vérification 30 min</h2>
+<p><small>Tant que l’application est ouverte, jusqu’à l’heure de la course.</small></p>
+<label>Adresse de mise à jour (data.json)<input id="url" type="url" placeholder="https://.../data.json"></label>
+<button type="button" id="b-sync">Git Update : mettre à jour maintenant</button>
+<ul id="journal"></ul></section>
+
+<section class="carte"><h2>Apprentissage (après course, 20h / 21h)</h2><div id="apprentissage"></div></section>
+
+<section class="carte premium"><h2>Saisie MANUEL</h2>
+<label>Date de la course<input id="s-date" type="date"></label>
+<h3>Course</h3>
+<input id="c-hippo" placeholder="Hippodrome"><input id="c-code" placeholder="Code (R1C4)"><input id="c-nom" placeholder="Nom du prix">
+<select id="c-type"><option value="">Type</option><option>Attelé</option><option>Monté</option><option>Plat</option><option>Haies</option><option>Steeple</option></select>
+<input id="c-dist" placeholder="Distance"><input id="c-terrain" placeholder="Terrain"><input id="c-partants" inputmode="numeric" placeholder="Nombre de partants"><label>Heure<input id="c-heure" type="time"></label>
+<h3>Nadiya</h3>
+<textarea id="transcription" placeholder="Coller la transcription de la vidéo"></textarea>
+<button type="button" id="b-extraire">Extraire les numéros</button>
+<input id="s-base" placeholder="Base (2) ex : 11-8"><input id="s-pronos" placeholder="Pronos ex : 10-5-7-4-14"><input id="s-surprise" placeholder="Surprise (1)">
+<h3>Autre source</h3>
+<input id="s-source" placeholder="Nom (ex : Canalturf)"><input id="s-top" placeholder="Sélection dans l’ordre ex : 4-8-5-10">
+<label><input id="s-obs" type="checkbox"> En observation (synthèse élargie seulement)</label>
+<h3>Arrivée officielle</h3>
+<input id="s-arrivee" placeholder="5 numéros ex : 5-4-6-13-9">
+<p><button type="button" id="b-saisir">Enregistrer</button></p><p id="s-msg" role="status"></p></section>
+
+<section class="carte"><h2>Arrivée</h2><p id="arrivee-etat">À vérifier</p><p><small>L’arrivée vient de la mise à jour ou de la saisie manuelle. Jamais inventée.</small></p></section>
+
+<section class="carte premium"><h2>Coller la revue de presse</h2>
+<p><small>Une source par ligne, ex : <code>Equidia 5-4-11-8</code>. Ligne <code>Arrivée 5-4-6-13-9</code> pour une course passée.</small></p>
+<label>Date de la course<input id="r-date" type="date"></label>
+<textarea id="r-texte" placeholder="Canalturf 5-11-4-8-3&#10;Turfoo 10-8-3-12"></textarea>
+<button type="button" id="b-revue">Lire et enregistrer</button><p id="r-msg" role="status"></p></section>
+
+<section class="carte premium"><h2>Demande sites manquants / import</h2>
+<p>Envoie à ton vendeur la source qui manque. Pour recevoir un bulletin, colle-le ici.</p>
+<textarea id="import" placeholder="Coller le bulletin (JSON)"></textarea>
+<button type="button" id="b-import">Importer</button> <button type="button" id="b-export">Afficher mes données</button>
+<p id="i-msg" role="status"></p><textarea id="export" readonly hidden></textarea></section>
+
+<section class="carte"><h2>Calendrier</h2><input id="choix-date" type="date"><div class="choix" id="jours"></div></section>
+
+<section class="carte"><h2>Licence</h2>
+<p id="licence-etat">Vérification de la licence…</p>
+<p>Identifiant appareil :</p><p class="id" id="appareil">…</p>
+<div id="tarifs"></div><p id="paiement"></p>
+<textarea id="code" placeholder="Coller le code PHENIX-..." autocapitalize="characters" spellcheck="false"></textarea>
+<button type="button" id="b-activer">Activer</button><p id="l-msg" role="status"></p></section>
+<noscript><p>Active JavaScript pour la mise à jour et la licence.</p></noscript>
+</main>
+<footer><p><b>Aucun gain garanti.</b> Réservé aux adultes. Joue avec modération.</p></footer>
+<script src="config.js"></script><script src="cle.js"></script><script src="data.js"></script><script src="core.js"></script><script src="collecte.js"></script><script src="licence.js"></script><script src="vue.js"></script><script src="app.js"></script>
+</body>
+</html>
