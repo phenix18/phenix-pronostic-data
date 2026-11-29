@@ -1,6 +1,6 @@
 {
-  "version": "1.5.1",
-  "notes": "Phenix 1.5.1 : themes sombre / clair / nuit, liste complete des sources, boules 3D partout, correctif d'affichage des analyses",
+  "version": "1.5.2",
+  "notes": "Phenix 1.5.2 : les 3 meilleurs pronostics du moment (sources les mieux mesurees, re-choisies chaque jour), annonce de mise a jour bien visible",
   "android": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics.apk",
   "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe"
 }
