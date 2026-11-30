@@ -1956,6 +1956,214 @@
      6
     ],
     "nb": 9
+   },
+   "arrivee": [
+    3,
+    15,
+    7,
+    5,
+    16
+   ]
+  },
+  "2026-11-30": {
+   "course": {
+    "hippodrome": "Vincennes",
+    "code": "R1C1",
+    "nom": "Prix de Meslay du Maine",
+    "type": "",
+    "distance": "",
+    "terrain": "",
+    "heure": "13:55",
+    "partants": 18
+   },
+   "sources": [
+    {
+     "id": "equidia",
+     "nom": "Equidia Notre Choix",
+     "top": [
+      13,
+      15,
+      5,
+      10,
+      8,
+      9,
+      14,
+      4
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "canalturf",
+     "nom": "Canalturf",
+     "top": [
+      5,
+      15,
+      14,
+      13,
+      8,
+      9,
+      11,
+      16
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zoneturf",
+     "nom": "Zone-Turf",
+     "top": [
+      5,
+      15,
+      13,
+      8,
+      9,
+      14,
+      18,
+      11
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "rdj",
+     "nom": "Rue des Joueurs",
+     "top": [
+      5,
+      13,
+      8,
+      15,
+      9,
+      14,
+      6,
+      4
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "genybet",
+     "nom": "Geny / Presse (Genybet)",
+     "top": [
+      5,
+      15,
+      9,
+      8,
+      13,
+      17,
+      14,
+      18
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfoo",
+     "nom": "Turfoo",
+     "top": [
+      8,
+      9,
+      13,
+      14,
+      17,
+      16,
+      15,
+      11
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "ouestfrance",
+     "nom": "Ouest-France",
+     "top": [
+      13,
+      15,
+      5,
+      14,
+      8,
+      9,
+      17,
+      11
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfomania",
+     "nom": "Turfomania",
+     "top": [
+      15,
+      13,
+      14,
+      9,
+      5,
+      17,
+      8,
+      11
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zeturf",
+     "nom": "ZEturf",
+     "top": [
+      15,
+      13,
+      5,
+      8,
+      9,
+      6,
+      17,
+      11
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      9,
+      5,
+      13,
+      8,
+      15,
+      17,
+      6,
+      4
+     ],
+     "statut": "qualifiee"
+    }
+   ],
+   "fige": {
+    "quand": "2026-11-30 01:16",
+    "nadiya": [],
+    "synthese": [
+     5,
+     13,
+     15,
+     8,
+     9,
+     14,
+     10
+    ],
+    "fusion": [
+     5,
+     13,
+     15,
+     8,
+     9,
+     14,
+     10,
+     11
+    ]
+   },
+   "matin": {
+    "quand": "2026-11-30 01:16",
+    "fusion": [
+     5,
+     13,
+     15,
+     8,
+     9,
+     14,
+     10,
+     11
+    ],
+    "nb": 10
    }
   }
  },
