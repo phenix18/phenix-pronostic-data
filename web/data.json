@@ -2164,6 +2164,422 @@
      11
     ],
     "nb": 10
+   },
+   "arrivee": [
+    15,
+    10,
+    14,
+    17,
+    2
+   ]
+  },
+  "2026-12-01": {
+   "course": {
+    "hippodrome": "Vincennes",
+    "code": "R1C1",
+    "nom": "Prix de Bressuire",
+    "type": "",
+    "distance": "",
+    "terrain": "",
+    "heure": "13:55",
+    "partants": 18
+   },
+   "sources": [
+    {
+     "id": "equidia",
+     "nom": "Equidia Notre Choix",
+     "top": [
+      15,
+      14,
+      10,
+      5,
+      16,
+      4,
+      3,
+      6
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "genybet",
+     "nom": "Geny / Presse (Genybet)",
+     "top": [
+      15,
+      10,
+      14,
+      5,
+      17,
+      4,
+      3,
+      12
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zoneturf",
+     "nom": "Zone-Turf",
+     "top": [
+      15,
+      10,
+      14,
+      5,
+      1,
+      3,
+      4,
+      12
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "canalturf",
+     "nom": "Canalturf",
+     "top": [
+      15,
+      10,
+      14,
+      3,
+      5,
+      17,
+      12,
+      4
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfomania",
+     "nom": "Turfomania",
+     "top": [
+      1,
+      3,
+      14,
+      6,
+      10,
+      17,
+      13,
+      9
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "ouestfrance",
+     "nom": "Ouest-France",
+     "top": [
+      15,
+      10,
+      5,
+      14,
+      17,
+      4,
+      3,
+      16
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zeturf",
+     "nom": "ZEturf",
+     "top": [
+      15,
+      5,
+      10,
+      6,
+      14,
+      13,
+      3,
+      4
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfoo",
+     "nom": "Turfoo",
+     "top": [
+      14,
+      18,
+      15,
+      16,
+      10,
+      4,
+      3,
+      6
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "pmucontinent",
+     "nom": "PMU Continent (gratuit) Notre Choix",
+     "top": [
+      3,
+      4,
+      14,
+      6
+     ],
+     "statut": "qualifiee"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      15,
+      14,
+      3,
+      6,
+      10,
+      5,
+      18
+     ],
+     "statut": "qualifiee"
+    }
+   ],
+   "testPmuc": {
+    "choix": [
+     3,
+     4,
+     14,
+     6
+    ],
+    "synthese": [
+     15,
+     10,
+     5,
+     17
+    ],
+    "tocards": [
+     16,
+     13
+    ]
+   }
+  },
+  "2026-12-02": {
+   "course": {
+    "hippodrome": "Deauville",
+    "code": "R1C1",
+    "nom": "Prix du Manoir de la Salamandre",
+    "type": "",
+    "distance": "",
+    "terrain": "",
+    "heure": "13:55",
+    "partants": 16
+   },
+   "sources": [
+    {
+     "id": "equidia",
+     "nom": "Equidia Notre Choix",
+     "top": [
+      10,
+      2,
+      7,
+      14,
+      13,
+      9,
+      6,
+      5
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "rdj",
+     "nom": "Rue des Joueurs",
+     "top": [
+      10,
+      2,
+      14,
+      5,
+      6,
+      3,
+      1,
+      13
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "genybet",
+     "nom": "Geny / Presse (Genybet)",
+     "top": [
+      2,
+      1,
+      5,
+      10,
+      9,
+      14,
+      13,
+      4
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zoneturf",
+     "nom": "Zone-Turf",
+     "top": [
+      2,
+      5,
+      10,
+      14,
+      13,
+      4,
+      1,
+      9
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "canalturf",
+     "nom": "Canalturf",
+     "top": [
+      1,
+      2,
+      5,
+      10,
+      13,
+      14,
+      4,
+      9
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfoo",
+     "nom": "Turfoo",
+     "top": [
+      1,
+      2,
+      4,
+      5,
+      3,
+      9,
+      13,
+      10
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zeturf",
+     "nom": "ZEturf",
+     "top": [
+      2,
+      10,
+      4,
+      14,
+      1,
+      6,
+      5,
+      13
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "ouestfrance",
+     "nom": "Ouest-France",
+     "top": [
+      2,
+      10,
+      4,
+      14,
+      5,
+      1,
+      9,
+      13
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfomania",
+     "nom": "Turfomania",
+     "top": [
+      14,
+      3,
+      12,
+      2,
+      8,
+      1,
+      5,
+      13
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "pmucontinent",
+     "nom": "PMU Continent (gratuit) Notre Choix",
+     "top": [
+      4,
+      1,
+      13,
+      3
+     ],
+     "statut": "qualifiee"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      2,
+      14,
+      5,
+      3,
+      10,
+      8,
+      1,
+      4
+     ],
+     "statut": "qualifiee"
+    }
+   ],
+   "testPmuc": {
+    "choix": [
+     4,
+     1,
+     13,
+     3
+    ],
+    "synthese": [
+     2,
+     10,
+     14,
+     5
+    ],
+    "tocards": [
+     16,
+     7
+    ]
+   },
+   "fige": {
+    "quand": "2026-12-02 04:19",
+    "nadiya": [],
+    "synthese": [
+     2,
+     10,
+     14,
+     5,
+     1,
+     4,
+     3,
+     7,
+     12
+    ],
+    "fusion": [
+     2,
+     10,
+     14,
+     5,
+     1,
+     4,
+     3,
+     13
+    ]
+   },
+   "matin": {
+    "quand": "2026-12-02 04:19",
+    "fusion": [
+     2,
+     10,
+     14,
+     5,
+     1,
+     4,
+     3,
+     13
+    ],
+    "nb": 11
    }
   }
  },
