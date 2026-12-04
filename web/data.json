@@ -2832,6 +2832,203 @@
      9
     ],
     "fiab": 54
+   },
+   "arrivee": [
+    4,
+    12,
+    6,
+    11,
+    8
+   ]
+  },
+  "2026-12-04": {
+   "course": {
+    "hippodrome": "Vincennes",
+    "code": "R1C4",
+    "nom": "Prix Aglaja",
+    "type": "",
+    "distance": "",
+    "terrain": "",
+    "heure": "20:15",
+    "partants": 16
+   },
+   "sources": [
+    {
+     "id": "ouestfrance",
+     "nom": "Ouest-France",
+     "top": [
+      3,
+      5,
+      16,
+      9,
+      8,
+      13,
+      15,
+      1
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfomania",
+     "nom": "Turfomania",
+     "top": [
+      9,
+      8,
+      1,
+      16,
+      13,
+      14,
+      11,
+      15
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfoo",
+     "nom": "Turfoo",
+     "top": [
+      3,
+      13,
+      15,
+      16,
+      14,
+      5,
+      9,
+      8
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zoneturf",
+     "nom": "Zone-Turf",
+     "top": [
+      5,
+      11,
+      9,
+      4,
+      13,
+      8,
+      2,
+      3
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "rdj",
+     "nom": "Rue des Joueurs",
+     "top": [
+      16,
+      5,
+      13,
+      3,
+      8,
+      15,
+      9,
+      4
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "genybet",
+     "nom": "Geny / Presse (Genybet)",
+     "top": [
+      5,
+      13,
+      9,
+      11,
+      3,
+      4,
+      8,
+      15
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "equidia",
+     "nom": "Equidia Notre Choix",
+     "top": [
+      5,
+      3,
+      8,
+      16,
+      9,
+      13,
+      1,
+      15
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "canalturf",
+     "nom": "Canalturf",
+     "top": [
+      5,
+      16,
+      3,
+      9,
+      13,
+      11,
+      12,
+      8
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      13,
+      15,
+      6,
+      3,
+      5,
+      16,
+      2,
+      10
+     ],
+     "statut": "qualifiee"
+    }
+   ],
+   "fige": {
+    "quand": "2026-12-04 06:57",
+    "nadiya": [],
+    "synthese": [
+     5,
+     3,
+     16,
+     13,
+     9,
+     8,
+     15,
+     11,
+     1,
+     6,
+     4
+    ],
+    "fusion": [
+     5,
+     3,
+     16,
+     13,
+     9,
+     8,
+     15,
+     11
+    ]
+   },
+   "matin": {
+    "quand": "2026-12-04 06:57",
+    "fusion": [
+     5,
+     3,
+     16,
+     13,
+     9,
+     8,
+     15,
+     11
+    ],
+    "nb": 9
    }
   }
  },
