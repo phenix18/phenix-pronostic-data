@@ -2974,6 +2974,17 @@
      "statut": "observation"
     },
     {
+     "id": "pmucontinent",
+     "nom": "PMU Continent (gratuit) Notre Choix",
+     "top": [
+      9,
+      12,
+      11,
+      13
+     ],
+     "statut": "qualifiee"
+    },
+    {
      "id": "turfin",
      "nom": "Turfin",
      "top": [
@@ -2989,18 +3000,37 @@
      "statut": "qualifiee"
     }
    ],
+   "testPmuc": {
+    "choix": [
+     9,
+     12,
+     11,
+     13
+    ],
+    "synthese": [
+     5,
+     3,
+     8,
+     16
+    ],
+    "tocards": [
+     14,
+     15
+    ]
+   },
    "fige": {
-    "quand": "2026-12-04 06:57",
+    "quand": "2026-12-04 08:21",
     "nadiya": [],
     "synthese": [
      5,
      3,
-     16,
-     13,
      9,
+     13,
+     16,
+     11,
      8,
      15,
-     11,
+     12,
      1,
      6,
      4
@@ -3008,12 +3038,12 @@
     "fusion": [
      5,
      3,
-     16,
-     13,
      9,
+     13,
+     16,
+     11,
      8,
-     15,
-     11
+     15
     ]
    },
    "matin": {
