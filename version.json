@@ -1,6 +1,10 @@
 {
-  "version": "1.6.1",
-  "notes": "Heure de depart en heure de Ouagadougou ; derniere minute publiee 1 h 30 avant le depart ; nouvelle carte Couple, Trio, Quarte, Quinte possibles avec la reussite mesuree ; nouvelles sources Arcenturf et PMU Continent en observation (detection automatique des sources fiables).",
+  "version": "1.6.2",
+  "notes": "Mise a jour directement depuis l'application : touche Mettre a jour, le fichier est telecharge, verifie puis installe. Ta licence est conservee.",
   "android": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics.apk",
-  "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe"
+  "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe",
+  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.6.2/Phenix-Pronostics.apk",
+  "androidSha256": "2a47d2cc24712ef8186bfaf49fedcd8b6706ce0801f9e710b476dcd9f98ac53b",
+  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.6.2/Phenix-Pronostics-installation.exe",
+  "pcSha256": "d394bfc210b4601b134ed51355c359604b915b85b5b4b46f5980aec8c88a8607"
 }
