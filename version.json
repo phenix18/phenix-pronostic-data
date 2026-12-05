@@ -1,6 +1,6 @@
 {
-  "version": "1.6.0",
-  "notes": "Phenix 1.6.0 : nouvel onglet Koudougou Premium (notes sur 100, contre-analyse, 3 selections Securite / Equilibre / Audacieux, tickets) en plus de la methode Phenix",
+  "version": "1.6.1",
+  "notes": "Heure de depart en heure de Ouagadougou ; derniere minute publiee 1 h 30 avant le depart ; nouvelle carte Couple, Trio, Quarte, Quinte possibles avec la reussite mesuree ; nouvelles sources Arcenturf et PMU Continent en observation (detection automatique des sources fiables).",
   "android": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics.apk",
   "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe"
 }
