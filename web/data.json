@@ -3263,6 +3263,245 @@
      4
     ],
     "nb": 11
+   },
+   "arrivee": [
+    11,
+    15,
+    13,
+    1,
+    6
+   ]
+  },
+  "2026-12-06": {
+   "course": {
+    "hippodrome": "Vincennes",
+    "code": "R1C4",
+    "nom": "Prix : finale du GNT 2026",
+    "type": "",
+    "distance": "",
+    "terrain": "",
+    "heure": "15:15",
+    "partants": 15
+   },
+   "sources": [
+    {
+     "id": "rdj",
+     "nom": "Rue des Joueurs",
+     "top": [
+      1,
+      9,
+      3,
+      5,
+      8,
+      13,
+      4,
+      11
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "genybet",
+     "nom": "Geny / Presse (Genybet)",
+     "top": [
+      3,
+      9,
+      1,
+      4,
+      10,
+      5,
+      11,
+      2
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zoneturf",
+     "nom": "Zone-Turf",
+     "top": [
+      3,
+      5,
+      4,
+      13,
+      10,
+      9,
+      8,
+      1
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "canalturf",
+     "nom": "Canalturf",
+     "top": [
+      1,
+      3,
+      13,
+      10,
+      9,
+      4,
+      5,
+      6
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "equidia",
+     "nom": "Equidia Notre Choix",
+     "top": [
+      1,
+      13,
+      9,
+      8,
+      10,
+      4,
+      5,
+      3
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zeturf",
+     "nom": "ZEturf",
+     "top": [
+      10,
+      5,
+      9,
+      3,
+      13,
+      11,
+      1,
+      4
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfoo",
+     "nom": "Turfoo",
+     "top": [
+      3,
+      1,
+      4,
+      8,
+      9,
+      10,
+      11,
+      13
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfomania",
+     "nom": "Turfomania",
+     "top": [
+      3,
+      4,
+      1,
+      9,
+      10,
+      8,
+      5,
+      13
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "ouestfrance",
+     "nom": "Ouest-France",
+     "top": [
+      3,
+      9,
+      5,
+      1,
+      10,
+      4,
+      13,
+      8
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "pmucontinent",
+     "nom": "PMU Continent (gratuit) Notre Choix",
+     "top": [
+      10,
+      11,
+      5,
+      2
+     ],
+     "statut": "qualifiee"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      9,
+      5,
+      4,
+      6,
+      1,
+      3,
+      10,
+      13
+     ],
+     "statut": "qualifiee"
+    }
+   ],
+   "testPmuc": {
+    "choix": [
+     10,
+     11,
+     5,
+     2
+    ],
+    "synthese": [
+     3,
+     9,
+     1,
+     4
+    ],
+    "tocards": [
+     2,
+     8
+    ]
+   },
+   "fige": {
+    "quand": "2026-12-06 00:55",
+    "nadiya": [],
+    "synthese": [
+     3,
+     1,
+     9,
+     5,
+     4,
+     13,
+     10,
+     8,
+     6
+    ],
+    "fusion": [
+     3,
+     1,
+     9,
+     5,
+     4,
+     13,
+     10,
+     8
+    ]
+   },
+   "matin": {
+    "quand": "2026-12-06 00:55",
+    "fusion": [
+     3,
+     1,
+     9,
+     5,
+     4,
+     13,
+     10,
+     8
+    ],
+    "nb": 11
    }
   }
  },
