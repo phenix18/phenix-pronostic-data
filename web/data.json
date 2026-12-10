@@ -4079,6 +4079,216 @@
      5
     ],
     "nb": 10
+   },
+   "arrivee": [
+    9,
+    3,
+    10,
+    8,
+    14
+   ]
+  },
+  "2026-12-10": {
+   "course": {
+    "hippodrome": "Vincennes",
+    "code": "R1C1",
+    "nom": "Prix Jean Boillereau (Prix de Blois 2026)",
+    "type": "",
+    "distance": "",
+    "terrain": "",
+    "heure": "13:55",
+    "partants": 16
+   },
+   "sources": [
+    {
+     "id": "equidia",
+     "nom": "Equidia Notre Choix",
+     "top": [
+      3,
+      12,
+      9,
+      10,
+      8,
+      7,
+      4,
+      6
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "canalturf",
+     "nom": "Canalturf",
+     "top": [
+      12,
+      3,
+      9,
+      6,
+      7,
+      10,
+      15,
+      4
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfomania",
+     "nom": "Turfomania",
+     "top": [
+      13,
+      6,
+      3,
+      1,
+      15,
+      8,
+      10,
+      7
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "rdj",
+     "nom": "Rue des Joueurs",
+     "top": [
+      12,
+      9,
+      3,
+      4,
+      10,
+      7,
+      15,
+      13
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "genybet",
+     "nom": "Geny / Presse (Genybet)",
+     "top": [
+      9,
+      3,
+      12,
+      10,
+      7,
+      6,
+      4,
+      8
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zeturf",
+     "nom": "ZEturf",
+     "top": [
+      9,
+      12,
+      3,
+      7,
+      4,
+      10,
+      8,
+      1
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfoo",
+     "nom": "Turfoo",
+     "top": [
+      3,
+      7,
+      6,
+      4,
+      5,
+      9,
+      12,
+      2
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "pmucontinent",
+     "nom": "PMU Continent (gratuit) Notre Choix",
+     "top": [
+      4,
+      10,
+      8,
+      6
+     ],
+     "statut": "qualifiee"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      10,
+      3,
+      4,
+      9,
+      8,
+      14,
+      12,
+      11
+     ],
+     "statut": "qualifiee"
+    }
+   ],
+   "testPmuc": {
+    "choix": [
+     4,
+     10,
+     8,
+     6
+    ],
+    "synthese": [
+     9,
+     12,
+     3,
+     7
+    ],
+    "tocards": [
+     1,
+     2
+    ]
+   },
+   "fige": {
+    "quand": "2026-12-10 01:03",
+    "nadiya": [],
+    "synthese": [
+     3,
+     9,
+     12,
+     10,
+     4,
+     6,
+     7,
+     13,
+     8,
+     1
+    ],
+    "fusion": [
+     3,
+     9,
+     12,
+     10,
+     4,
+     6,
+     7,
+     8
+    ]
+   },
+   "matin": {
+    "quand": "2026-12-10 01:03",
+    "fusion": [
+     3,
+     9,
+     12,
+     10,
+     4,
+     6,
+     7,
+     8
+    ],
+    "nb": 9
    }
   }
  },
