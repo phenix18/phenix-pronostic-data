@@ -1,10 +1,10 @@
 {
-  "version": "1.6.4",
-  "notes": "Revue des jeux apres 3 jours sans ordre/desordre : tickets elargis mesures sur 106 courses (Couple place 3 et 4 chevaux, Trio 1 base + 4 et 6 chevaux, Quarte desordre 6 et 8 chevaux), avec le cout et la reussite mesuree de chacun.",
+  "version": "1.6.5",
+  "notes": "Gains reels : rapports officiels PMU (Couple place, Tierce desordre pour le Trio, Quarte+, Quinte+). Chaque ticket de la carte affiche son bilan passe, et la verification de chaque jour affiche le gain reel de chaque ticket.",
   "android": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics.apk",
   "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe",
-  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.6.4/Phenix-Pronostics.apk",
-  "androidSha256": "a6596eb04d4fb5d5798c1b906dc9242a6745f92693d4a20d3f726deb71d937d5",
-  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.6.4/Phenix-Pronostics-installation.exe",
-  "pcSha256": "6830e470d6421fb0551a070a685c55827199f72fc4d404e298765c2ceaad5a44"
+  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.6.5/Phenix-Pronostics.apk",
+  "androidSha256": "5ee6bb0a530a5855bf0140c8996f0a6c3bc847f961525f00c590ee0dbd0e6db4",
+  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.6.5/Phenix-Pronostics-installation.exe",
+  "pcSha256": "712e94ef6dde5a1abb16075dc64356b42278311e02d278ec197bdd6c93a99355"
 }
