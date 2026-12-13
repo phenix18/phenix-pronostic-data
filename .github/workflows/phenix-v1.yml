@@ -91,7 +91,7 @@ jobs:
               etape "Pronostic / mise a jour" node outils/pronostic_du_jour.js
               etape "Archives et correlations" node outils/archives.js
               etape "Build (chiffrement)" node scripts/build-web.js
-              if envoyer publier main "Pronostics $D (robot)" "pronos.enc version.json"; then echo "$(date -u +%T)  publie"; else echo "$(date -u +%T)  publication impossible"; fi
+              if envoyer publier main "Pronostics $D (robot)" "pronos.enc"; then echo "$(date -u +%T)  publie"; else echo "$(date -u +%T)  publication impossible"; fi
               sed 's/^/      /' /tmp/detail.log 2>/dev/null | tail -n 400 >> "$J"; rm -f /tmp/detail.log
               tail -n 3000 "$J" > /tmp/j && mv /tmp/j "$J"
               git -C publier checkout -- . > /dev/null 2>&1
