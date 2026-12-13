@@ -1,10 +1,10 @@
 {
-  "version": "1.6.6",
-  "notes": "Phenix 1.6.6 : mise a jour du pronostic chaque heure jusqu'au depart, arrivee verifiee juste apres la course, carte type de course / terrain / chevaux reguliers / drivers en forme, archives completes des Quinte.",
+  "version": "1.6.7",
+  "notes": "Phenix 1.6.7 : les pronostics se mettent a jour tout seuls dans l'appli (toutes les 10 min et a chaque retour) ; calcul assure en ligne meme quand le PC est eteint.",
   "android": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics.apk",
   "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe",
-  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.6.6/Phenix-Pronostics.apk",
-  "androidSha256": "e4ecd7786679fc29b34e686d0e053f740b5410c18b14732ea448c5cdb2f18adc",
-  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.6.6/Phenix-Pronostics-installation.exe",
-  "pcSha256": "881b138b103f3a63064cbd781fc5457596a3718f40b393aaa3a1864ed0686ff5"
+  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.6.7/Phenix-Pronostics.apk",
+  "androidSha256": "3ee130756ef69553832932ce379f0aaf67e7b94fa8a648ea5c4ac810760bc2f3",
+  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.6.7/Phenix-Pronostics-installation.exe",
+  "pcSha256": "bbc42e81585f0283dd9b13c1d7f342241754e175310c1db24482816eddb56a63"
 }
