@@ -1,0 +1,94 @@
+# Phenix v1.x (application des clients) : le robot fait le meme travail que le PC, meme PC eteint.
+# Toutes les 10 min de 06h a 23h50 (UTC = heure de Ouagadougou) il regarde s'il y a quelque chose a faire :
+# pronostic du jour, derniere minute H-1h30, mise a jour horaire, arrivee apres la course, rapports PMU.
+# Le code et l'historique restent PRIVES (phenix-code). Rien n'est affiche dans ce journal public :
+# chaque etape n'ecrit que OK ou ECHEC ; le detail va dans donnees/journal_robot.log (branche privee).
+name: Phenix v1 - robot pronostics
+on:
+  schedule:
+    - cron: '*/10 6-23 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: phenix-v1
+  cancel-in-progress: false
+jobs:
+  passage:
+    if: github.repository == 'phenix18/phenix-pronostic-data'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Code Phenix (prive)
+        uses: actions/checkout@v4
+        with:
+          repository: phenix18/phenix-code
+          ref: v1.4
+          ssh-key: ${{ secrets.ETAT_SSH_KEY }}
+          path: code
+          show-progress: false
+      - name: Historique (prive)
+        uses: actions/checkout@v4
+        with:
+          repository: phenix18/phenix-code
+          ref: etat
+          ssh-key: ${{ secrets.ETAT_SSH_KEY }}
+          path: code/donnees
+          show-progress: false
+      - name: Depot publie
+        uses: actions/checkout@v4
+        with:
+          path: code/publier
+          show-progress: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Quelque chose a faire ?
+        id: afaire
+        working-directory: code
+        run: |
+          D=$(date -u +%F)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ ! -f "donnees/decouverte_$D.ok" ] \
+             || node outils/pronostic_du_jour.js --a-faire > /dev/null 2>&1; then echo "go=1" >> "$GITHUB_OUTPUT"; echo "Oui"; else echo "go=0" >> "$GITHUB_OUTPUT"; echo "Rien a faire"; fi
+      - name: Outils de construction
+        if: steps.afaire.outputs.go == '1'
+        run: |
+          mkdir -p /tmp/outils && cd /tmp/outils && npm init -y > /dev/null && npm install --no-audit --no-fund javascript-obfuscator@4.2.2 qrcode@1.5.4 > /dev/null 2>&1 && echo OK
+      - name: Passage Phenix
+        if: steps.afaire.outputs.go == '1'
+        working-directory: code
+        env:
+          PHENIX_SECRET: ${{ secrets.PHENIX_SECRET }}
+          NODE_PATH: /tmp/outils/node_modules
+        run: |
+          J=donnees/journal_robot.log; D=$(date -u +%F)
+          R=OK
+          etape() { nom="$1"; shift; if "$@" >> /tmp/detail.log 2>&1; then R=OK; else R="ECHEC ($?)"; fi; echo "$(date -u '+%F %T')  $nom -> $R" | tee -a "$J" | sed 's/^.\{20\}//'; }
+          echo "$(date -u '+%F %T')  ===== Robot GitHub =====" >> "$J"
+          if [ ! -f "donnees/decouverte_$D.ok" ]; then etape "Recherche de sources" node outils/decouverte_sources.js; if [ "$R" = OK ]; then touch "donnees/decouverte_$D.ok"; fi; fi
+          etape "Pronostic / mise a jour" node outils/pronostic_du_jour.js
+          etape "Archives et correlations" node outils/archives.js
+          etape "Build (chiffrement)" node scripts/build-web.js
+          sed 's/^/      /' /tmp/detail.log | tail -n 400 >> "$J"
+          rm -f /tmp/detail.log
+          tail -n 3000 "$J" > /tmp/j && mv /tmp/j "$J"
+      - name: Publier pour les applications
+        if: steps.afaire.outputs.go == '1'
+        working-directory: code/publier
+        run: |
+          git config user.name phenix-robot; git config user.email phenix-robot@users.noreply.github.com
+          git add pronos.enc version.json
+          if git diff --cached --quiet; then echo "Rien de nouveau"; exit 0; fi
+          git commit -q -m "Pronostics $(date -u +%F) (robot)"
+          for i in 1 2 3; do git pull -q --rebase -X theirs origin main > /dev/null 2>&1 && git push -q origin HEAD:main > /dev/null 2>&1 && { echo "Publie"; exit 0; }; git rebase --abort > /dev/null 2>&1; sleep 5; done
+          echo "Publication impossible"; exit 1
+      - name: Sauver l'historique
+        if: always() && steps.afaire.outputs.go == '1'
+        working-directory: code/donnees
+        run: |
+          git config user.name phenix-robot; git config user.email phenix-robot@users.noreply.github.com
+          git add -A
+          if git diff --cached --quiet; then echo "Inchange"; exit 0; fi
+          git commit -q -m "Etat $(date -u '+%F %H:%M') (robot)"
+          for i in 1 2 3; do git pull -q --rebase -X theirs origin etat > /dev/null 2>&1 && git push -q origin HEAD:etat > /dev/null 2>&1 && { echo "Sauve"; exit 0; }; git rebase --abort > /dev/null 2>&1; sleep 5; done
+          echo "Sauvegarde impossible"; exit 1
