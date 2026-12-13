@@ -1,10 +1,10 @@
 {
-  "version": "1.6.8",
-  "notes": "Phenix 1.6.8 : Koudougou plus fiable (modele appris sur les Quintes passes : cote du matin + consensus Phenix, chances de gagner en %), assistant Phenix replie (toucher pour lire).",
+  "version": "1.6.9",
+  "notes": "Phenix 1.6.9 : Koudougou complete les profils (chevaux de train, attentistes, bons vireurs, bons finisseurs, bons demarreurs) en lisant les commentaires de course PMU des dernieres sorties, avec la phrase qui le justifie.",
   "android": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics.apk",
   "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe",
-  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.6.8/Phenix-Pronostics.apk",
-  "androidSha256": "109dc2ac1c5f5d9f1c54e9cfa1ad8ec5651b83d13f4a42410475f4dd6c8f963c",
-  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.6.8/Phenix-Pronostics-installation.exe",
-  "pcSha256": "02bfebd5978aa938664e69a739a4e3bf2096d8f29cbd6af16e1c340b27d6a1ae"
+  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.6.9/Phenix-Pronostics.apk",
+  "androidSha256": "8fc6beffc78d4eac724a97be7e76b8cad6b08fedc4ae56a6a9a9a1fd37ff1931",
+  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.6.9/Phenix-Pronostics-installation.exe",
+  "pcSha256": "89fac75600f72ab3ffd3d81419645e53e2a91411da12060aed85a9402694836d"
 }
