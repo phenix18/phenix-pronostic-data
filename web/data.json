@@ -4957,6 +4957,200 @@
      13
     ],
     "nb": 11
+   },
+   "arrivee": [
+    18,
+    10,
+    3,
+    7,
+    2
+   ]
+  },
+  "2026-12-14": {
+   "course": {
+    "hippodrome": "Chantilly",
+    "code": "R1C5",
+    "nom": "Prix de la Piste des Lions",
+    "type": "",
+    "distance": "",
+    "terrain": "",
+    "heure": "13:55",
+    "partants": 16
+   },
+   "sources": [
+    {
+     "id": "equidia",
+     "nom": "Equidia Notre Choix",
+     "top": [
+      4,
+      1,
+      3,
+      5,
+      6,
+      16,
+      14,
+      13
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "rdj",
+     "nom": "Rue des Joueurs",
+     "top": [
+      1,
+      4,
+      3,
+      16,
+      5,
+      6,
+      2,
+      14
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "genybet",
+     "nom": "Geny / Presse (Genybet)",
+     "top": [
+      3,
+      6,
+      1,
+      5,
+      11,
+      4,
+      7,
+      12
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "canalturf",
+     "nom": "Canalturf",
+     "top": [
+      1,
+      3,
+      6,
+      4,
+      5,
+      16,
+      7,
+      14
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfoo",
+     "nom": "Turfoo",
+     "top": [
+      3,
+      5,
+      1,
+      9,
+      4,
+      6,
+      7,
+      12
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "ouestfrance",
+     "nom": "Ouest-France",
+     "top": [
+      1,
+      16,
+      6,
+      3,
+      14,
+      5,
+      4,
+      12
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfomania",
+     "nom": "Turfomania",
+     "top": [
+      3,
+      1,
+      6,
+      7,
+      9,
+      4,
+      5,
+      14
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zeturf",
+     "nom": "ZEturf",
+     "top": [
+      1,
+      3,
+      4,
+      6,
+      11,
+      16,
+      7,
+      5
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      1,
+      3,
+      4,
+      5,
+      16,
+      6,
+      7,
+      10
+     ],
+     "statut": "qualifiee"
+    }
+   ],
+   "fige": {
+    "quand": "2026-12-14 02:08",
+    "nadiya": [],
+    "synthese": [
+     1,
+     3,
+     4,
+     6,
+     5,
+     16,
+     7,
+     9
+    ],
+    "fusion": [
+     1,
+     3,
+     4,
+     6,
+     5,
+     16,
+     7,
+     14
+    ]
+   },
+   "matin": {
+    "quand": "2026-12-14 02:08",
+    "fusion": [
+     1,
+     3,
+     4,
+     6,
+     5,
+     16,
+     7,
+     14
+    ],
+    "nb": 9
    }
   }
  },
