@@ -5393,6 +5393,173 @@
     ],
     "nb": 11
    }
+  },
+  "2026-12-16": {
+   "sources": [
+    {
+     "id": "equidia",
+     "nom": "Equidia Notre Choix",
+     "top": [
+      9,
+      3,
+      4,
+      5,
+      12,
+      14,
+      13,
+      6
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "genybet",
+     "nom": "Geny / Presse (Genybet)",
+     "top": [
+      9,
+      12,
+      3,
+      4,
+      5,
+      7,
+      14,
+      10
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "canalturf",
+     "nom": "Canalturf",
+     "top": [
+      9,
+      12,
+      3,
+      4,
+      5,
+      14,
+      7,
+      1
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zoneturf",
+     "nom": "Zone-Turf",
+     "top": [
+      3,
+      9,
+      12,
+      4,
+      5,
+      7,
+      14,
+      6
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfoo",
+     "nom": "Turfoo",
+     "top": [
+      9,
+      3,
+      7,
+      4,
+      5,
+      6,
+      8,
+      12
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfomania",
+     "nom": "Turfomania",
+     "top": [
+      9,
+      13,
+      4,
+      12,
+      5,
+      3,
+      11,
+      8
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "ouestfrance",
+     "nom": "Ouest-France",
+     "top": [
+      3,
+      4,
+      9,
+      5,
+      12,
+      14,
+      7,
+      13
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "pmucontinent",
+     "nom": "PMU Continent (gratuit) Notre Choix",
+     "top": [
+      5,
+      14,
+      7,
+      13
+     ],
+     "statut": "qualifiee"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      9,
+      12,
+      3,
+      14,
+      4,
+      5,
+      13,
+      7
+     ],
+     "statut": "qualifiee"
+    }
+   ],
+   "testPmuc": {
+    "choix": [
+     5,
+     14,
+     7,
+     13
+    ],
+    "synthese": [
+     9,
+     4,
+     3,
+     12
+    ],
+    "tocards": [
+     10,
+     6
+    ]
+   },
+   "matin": {
+    "quand": "2026-12-16 02:54",
+    "fusion": [
+     9,
+     3,
+     12,
+     4,
+     5,
+     7,
+     13,
+     14
+    ],
+    "nb": 9
+   }
   }
  },
  "declares": {
