@@ -5797,6 +5797,210 @@
      6
     ],
     "nb": 11
+   },
+   "arrivee": [
+    10,
+    1,
+    12,
+    4,
+    7
+   ]
+  },
+  "2026-12-18": {
+   "sources": [
+    {
+     "id": "turfoo",
+     "nom": "Turfoo",
+     "top": [
+      11,
+      1,
+      4,
+      3,
+      2,
+      8,
+      6,
+      12
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "equidia",
+     "nom": "Equidia Notre Choix",
+     "top": [
+      11,
+      1,
+      3,
+      14,
+      2,
+      8,
+      5,
+      16
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "rdj",
+     "nom": "Rue des Joueurs",
+     "top": [
+      11,
+      1,
+      16,
+      3,
+      4,
+      6,
+      10,
+      2
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "genybet",
+     "nom": "Geny / Presse (Genybet)",
+     "top": [
+      11,
+      16,
+      3,
+      1,
+      2,
+      4,
+      6,
+      8
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "canalturf",
+     "nom": "Canalturf",
+     "top": [
+      11,
+      3,
+      1,
+      4,
+      2,
+      16,
+      6,
+      8
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zoneturf",
+     "nom": "Zone-Turf",
+     "top": [
+      11,
+      1,
+      8,
+      3,
+      4,
+      16,
+      5,
+      2
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "ouestfrance",
+     "nom": "Ouest-France",
+     "top": [
+      11,
+      8,
+      1,
+      6,
+      4,
+      3,
+      2,
+      14
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfomania",
+     "nom": "Turfomania",
+     "top": [
+      11,
+      1,
+      3,
+      4,
+      16,
+      5,
+      2,
+      10
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zeturf",
+     "nom": "ZEturf",
+     "top": [
+      8,
+      11,
+      16,
+      6,
+      2,
+      14,
+      1,
+      3
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "pmucontinent",
+     "nom": "PMU Continent (gratuit) Notre Choix",
+     "top": [
+      6,
+      8,
+      3,
+      16
+     ],
+     "statut": "qualifiee"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      1,
+      11,
+      4,
+      8,
+      6,
+      16,
+      15,
+      14
+     ],
+     "statut": "qualifiee"
+    }
+   ],
+   "testPmuc": {
+    "choix": [
+     6,
+     8,
+     3,
+     16
+    ],
+    "synthese": [
+     11,
+     1,
+     2,
+     4
+    ],
+    "tocards": [
+     14,
+     10
+    ]
+   },
+   "matin": {
+    "quand": "2026-12-18 13:46",
+    "fusion": [
+     11,
+     1,
+     3,
+     8,
+     16,
+     4,
+     6,
+     2
+    ],
+    "nb": 11
    }
   }
  },
