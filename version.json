@@ -1,10 +1,10 @@
 {
-  "version": "1.7.0",
-  "notes": "Toutes les courses R1 a Rn (France et etranger) avec Base, Trio, Quarte et Complement, confiance VERT/ORANGE/ROUGE, suivi de regularite, onglet Arrivees, Quarte+ et Quinte+ en option, mise a jour toutes les 30 minutes.",
+  "version": "1.7.1",
+  "notes": "Nouvelles sources Geny et Zone-Turf dans Toutes les courses (synthese sur 6 sources).",
   "android": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics.apk",
   "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe",
-  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.7.0/Phenix-Pronostics.apk",
-  "androidSha256": "8617b27a801b04a52045290a5affd81f2b6a5d2d49966980f2d8a3811a000d86",
-  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.7.0/Phenix-Pronostics-installation.exe",
-  "pcSha256": "0616f31495ef2a83d83662f83ecdce8150d2e4843dd5ed7f8a88b2e438e6e39e"
+  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.7.1/Phenix-Pronostics.apk",
+  "androidSha256": "16467e450811a56e182ad489ab71dfd9962beddf9e1e78a1261659c93e9979fe",
+  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.7.1/Phenix-Pronostics-installation.exe",
+  "pcSha256": "57cf7394ebfddf397bb74ec444d2dbc5a405016957f92370ce37aef02e667404"
 }
