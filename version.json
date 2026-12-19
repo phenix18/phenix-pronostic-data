@@ -1,10 +1,10 @@
 {
-  "version": "1.6.9",
-  "notes": "Phenix 1.6.9 : Koudougou complete les profils (chevaux de train, attentistes, bons vireurs, bons finisseurs, bons demarreurs) en lisant les commentaires de course PMU des dernieres sorties, avec la phrase qui le justifie.",
+  "version": "1.7.0",
+  "notes": "Toutes les courses R1 a Rn (France et etranger) avec Base, Trio, Quarte et Complement, confiance VERT/ORANGE/ROUGE, suivi de regularite, onglet Arrivees, Quarte+ et Quinte+ en option, mise a jour toutes les 30 minutes.",
   "android": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics.apk",
   "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe",
-  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.6.9/Phenix-Pronostics.apk",
-  "androidSha256": "8fc6beffc78d4eac724a97be7e76b8cad6b08fedc4ae56a6a9a9a1fd37ff1931",
-  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.6.9/Phenix-Pronostics-installation.exe",
-  "pcSha256": "89fac75600f72ab3ffd3d81419645e53e2a91411da12060aed85a9402694836d"
+  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.7.0/Phenix-Pronostics.apk",
+  "androidSha256": "8617b27a801b04a52045290a5affd81f2b6a5d2d49966980f2d8a3811a000d86",
+  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.7.0/Phenix-Pronostics-installation.exe",
+  "pcSha256": "0616f31495ef2a83d83662f83ecdce8150d2e4843dd5ed7f8a88b2e438e6e39e"
 }
