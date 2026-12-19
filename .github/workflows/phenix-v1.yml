@@ -84,12 +84,17 @@ jobs:
             if [ "$premier" = 1 ] && [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.actor }}" != "github-actions[bot]" ]; then go=1
             elif [ "$(date -u +%H)" -ge 6 ] && [ ! -f "donnees/decouverte_$D.ok" ]; then go=1
             elif node outils/pronostic_du_jour.js --a-faire > /dev/null 2>&1; then go=1; else go=0; fi
+            # 1.7.0 : toutes les courses (R1...Rn) mises a jour toutes les 30 min
+            if [ -f outils/courses_du_jour.js ] && node outils/courses_du_jour.js --a-faire > /dev/null 2>&1; then gc=1; else gc=0; fi
             premier=0
-            if [ "$go" = 1 ]; then
+            if [ "$go" = 1 ] || [ "$gc" = 1 ]; then
               echo "$(date -u '+%F %T')  ===== Robot GitHub =====" >> "$J"
-              if [ "$(date -u +%H)" -ge 6 ] && [ ! -f "donnees/decouverte_$D.ok" ]; then etape "Recherche de sources" node outils/decouverte_sources.js; if [ "$R" = OK ]; then touch "donnees/decouverte_$D.ok"; fi; fi
-              etape "Pronostic / mise a jour" node outils/pronostic_du_jour.js
-              etape "Archives et correlations" node outils/archives.js
+              if [ "$go" = 1 ]; then
+                if [ "$(date -u +%H)" -ge 6 ] && [ ! -f "donnees/decouverte_$D.ok" ]; then etape "Recherche de sources" node outils/decouverte_sources.js; if [ "$R" = OK ]; then touch "donnees/decouverte_$D.ok"; fi; fi
+                etape "Pronostic / mise a jour" node outils/pronostic_du_jour.js
+                etape "Archives et correlations" node outils/archives.js
+              fi
+              if [ "$gc" = 1 ]; then etape "Toutes les courses" node outils/courses_du_jour.js; fi
               etape "Build (chiffrement)" node scripts/build-web.js
               if envoyer publier main "Pronostics $D (robot)" "pronos.enc"; then echo "$(date -u +%T)  publie"; else echo "$(date -u +%T)  publication impossible"; fi
               sed 's/^/      /' /tmp/detail.log 2>/dev/null | tail -n 400 >> "$J"; rm -f /tmp/detail.log
