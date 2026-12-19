@@ -6001,6 +6001,235 @@
      2
     ],
     "nb": 11
+   },
+   "arrivee": [
+    11,
+    3,
+    6,
+    7,
+    10
+   ]
+  },
+  "2026-12-19": {
+   "course": {
+    "hippodrome": "Vincennes",
+    "code": "R1C4",
+    "nom": "Prix d’Evrecy",
+    "type": "",
+    "distance": "",
+    "terrain": "",
+    "heure": "15:15",
+    "partants": 16
+   },
+   "sources": [
+    {
+     "id": "equidia",
+     "nom": "Equidia Notre Choix",
+     "top": [
+      12,
+      9,
+      16,
+      10,
+      13,
+      15,
+      2,
+      8
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "genybet",
+     "nom": "Geny / Presse (Genybet)",
+     "top": [
+      12,
+      16,
+      9,
+      10,
+      2,
+      4,
+      8,
+      7
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zoneturf",
+     "nom": "Zone-Turf",
+     "top": [
+      16,
+      9,
+      12,
+      15,
+      10,
+      8,
+      7,
+      4
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "canalturf",
+     "nom": "Canalturf",
+     "top": [
+      10,
+      15,
+      12,
+      16,
+      9,
+      8,
+      14,
+      7
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "ouestfrance",
+     "nom": "Ouest-France",
+     "top": [
+      9,
+      16,
+      12,
+      15,
+      7,
+      8,
+      10,
+      2
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfomania",
+     "nom": "Turfomania",
+     "top": [
+      16,
+      7,
+      9,
+      8,
+      5,
+      15,
+      10,
+      14
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfoo",
+     "nom": "Turfoo",
+     "top": [
+      12,
+      2,
+      15,
+      16,
+      14,
+      9,
+      8,
+      7
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "pmucontinent",
+     "nom": "PMU Continent (gratuit) Notre Choix",
+     "top": [
+      15,
+      8,
+      7,
+      5
+     ],
+     "statut": "qualifiee"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      16,
+      9,
+      8,
+      12,
+      1,
+      10,
+      15,
+      3
+     ],
+     "statut": "qualifiee"
+    }
+   ],
+   "testPmuc": {
+    "choix": [
+     15,
+     8,
+     7,
+     5
+    ],
+    "synthese": [
+     16,
+     12,
+     10,
+     9
+    ],
+    "tocards": [
+     2,
+     13
+    ]
+   },
+   "fige": {
+    "quand": "2026-12-19 13:08",
+    "nadiya": [],
+    "synthese": [
+     16,
+     12,
+     9,
+     15,
+     8,
+     10,
+     7,
+     2,
+     5
+    ],
+    "fusion": [
+     16,
+     12,
+     9,
+     15,
+     8,
+     10,
+     7,
+     2
+    ]
+   },
+   "matin": {
+    "quand": "2026-12-19 13:08",
+    "fusion": [
+     16,
+     12,
+     9,
+     15,
+     8,
+     10,
+     7,
+     2
+    ],
+    "nb": 9
+   },
+   "dm": {
+    "quand": "2026-12-19 13:08",
+    "fusion": [
+     16,
+     12,
+     9,
+     15,
+     8,
+     10,
+     7,
+     2
+    ],
+    "nb": 9,
+    "derniers": [
+     8,
+     10,
+     15
+    ],
+    "fiab": 53
    }
   }
  },
