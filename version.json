@@ -1,10 +1,10 @@
 {
-  "version": "1.7.1",
-  "notes": "Nouvelles sources Geny et Zone-Turf dans Toutes les courses (synthese sur 6 sources).",
+  "version": "1.7.2",
+  "notes": "Toutes les courses : boutons Copier et Partager (resume du jour, reunion, course).",
   "android": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics.apk",
   "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe",
-  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.7.1/Phenix-Pronostics.apk",
-  "androidSha256": "16467e450811a56e182ad489ab71dfd9962beddf9e1e78a1261659c93e9979fe",
-  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.7.1/Phenix-Pronostics-installation.exe",
-  "pcSha256": "57cf7394ebfddf397bb74ec444d2dbc5a405016957f92370ce37aef02e667404"
+  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.7.2/Phenix-Pronostics.apk",
+  "androidSha256": "c0c1bb483b0919251d542aadf534487a6eb5a348523b6569c669ea3b1131d489",
+  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.7.2/Phenix-Pronostics-installation.exe",
+  "pcSha256": "6c5233d6883fc3666c6f19e84d82ee8d9192e2430e1720a9405d29ed1b77d9c4"
 }
