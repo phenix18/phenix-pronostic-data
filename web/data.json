@@ -6230,6 +6230,253 @@
      15
     ],
     "fiab": 53
+   },
+   "arrivee": [
+    16,
+    9,
+    15,
+    8,
+    10
+   ]
+  },
+  "2026-12-20": {
+   "course": {
+    "hippodrome": "Vincennes",
+    "code": "R1C4",
+    "nom": "Prix de Briare",
+    "type": "",
+    "distance": "",
+    "terrain": "",
+    "heure": "15:15",
+    "partants": 18
+   },
+   "sources": [
+    {
+     "id": "zoneturf",
+     "nom": "Zone-Turf",
+     "top": [
+      14,
+      7,
+      16,
+      13,
+      8,
+      12,
+      15,
+      3
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfoo",
+     "nom": "Turfoo",
+     "top": [
+      14,
+      11,
+      13,
+      12,
+      16,
+      17,
+      4,
+      1
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zeturf",
+     "nom": "ZEturf",
+     "top": [
+      14,
+      3,
+      7,
+      12,
+      15,
+      2,
+      17,
+      8
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "canalturf",
+     "nom": "Canalturf",
+     "top": [
+      14,
+      12,
+      7,
+      3,
+      17,
+      2,
+      10,
+      15
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfomania",
+     "nom": "Turfomania",
+     "top": [
+      12,
+      2,
+      3,
+      1,
+      14,
+      16,
+      8,
+      7
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "equidia",
+     "nom": "Equidia Notre Choix",
+     "top": [
+      14,
+      16,
+      3,
+      7,
+      12,
+      8,
+      2,
+      17
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "rdj",
+     "nom": "Rue des Joueurs",
+     "top": [
+      14,
+      7,
+      3,
+      12,
+      1,
+      2,
+      17,
+      16
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "genybet",
+     "nom": "Geny / Presse (Genybet)",
+     "top": [
+      14,
+      12,
+      11,
+      13,
+      16,
+      7,
+      2,
+      8
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "pmucontinent",
+     "nom": "PMU Continent (gratuit) Notre Choix",
+     "top": [
+      16,
+      8,
+      2,
+      17
+     ],
+     "statut": "qualifiee"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      12,
+      15,
+      2,
+      3,
+      7,
+      14,
+      5,
+      10
+     ],
+     "statut": "qualifiee"
+    }
+   ],
+   "testPmuc": {
+    "choix": [
+     16,
+     8,
+     2,
+     17
+    ],
+    "synthese": [
+     14,
+     12,
+     3,
+     7
+    ],
+    "tocards": [
+     15,
+     4
+    ]
+   },
+   "fige": {
+    "quand": "2026-12-20 13:12",
+    "nadiya": [],
+    "synthese": [
+     14,
+     12,
+     3,
+     7,
+     16,
+     2,
+     11,
+     13,
+     8,
+     15,
+     1,
+     17
+    ],
+    "fusion": [
+     14,
+     12,
+     3,
+     7,
+     16,
+     2,
+     11,
+     8
+    ]
+   },
+   "matin": {
+    "quand": "2026-12-20 13:12",
+    "fusion": [
+     14,
+     12,
+     3,
+     7,
+     16,
+     2,
+     11,
+     8
+    ],
+    "nb": 10
+   },
+   "dm": {
+    "quand": "2026-12-20 13:12",
+    "fusion": [
+     14,
+     12,
+     3,
+     7,
+     16,
+     2,
+     11,
+     8
+    ],
+    "nb": 10,
+    "derniers": [
+     2,
+     17,
+     15
+    ],
+    "fiab": 55
    }
   }
  },
