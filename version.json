@@ -1,10 +1,10 @@
 {
-  "version": "1.7.2",
-  "notes": "Toutes les courses : boutons Copier et Partager (resume du jour, reunion, course).",
+  "version": "1.8.0",
+  "notes": "Toutes les courses : module Expert (type de course, distance, terrain), sources les plus regulieres par type, aptitude des chevaux.",
   "android": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics.apk",
   "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe",
-  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.7.2/Phenix-Pronostics.apk",
-  "androidSha256": "c0c1bb483b0919251d542aadf534487a6eb5a348523b6569c669ea3b1131d489",
-  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.7.2/Phenix-Pronostics-installation.exe",
-  "pcSha256": "6c5233d6883fc3666c6f19e84d82ee8d9192e2430e1720a9405d29ed1b77d9c4"
+  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.8.0/Phenix-Pronostics.apk",
+  "androidSha256": "f00c38d6b5cd45872f5e34cb6c141f0ec673fc45a8769bfd566e25373c6a429b",
+  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.8.0/Phenix-Pronostics-installation.exe",
+  "pcSha256": "e99cc9804fa0a63672677da0ab440491cd4e69bab4cd7bdc598129b0d5a6a7ef"
 }
