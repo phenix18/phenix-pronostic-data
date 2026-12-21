@@ -6477,6 +6477,61 @@
      15
     ],
     "fiab": 55
+   },
+   "arrivee": [
+    7,
+    8,
+    14,
+    16,
+    1
+   ]
+  },
+  "2026-12-21": {
+   "sources": [
+    {
+     "id": "pmucontinent",
+     "nom": "PMU Continent (gratuit) Notre Choix",
+     "top": [
+      7,
+      1,
+      16,
+      12
+     ],
+     "statut": "qualifiee"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      3,
+      14,
+      16,
+      12,
+      10,
+      13,
+      2,
+      7
+     ],
+     "statut": "qualifiee"
+    }
+   ],
+   "testPmuc": {
+    "choix": [
+     7,
+     1,
+     16,
+     12
+    ],
+    "synthese": [
+     14,
+     3,
+     2,
+     10
+    ],
+    "tocards": [
+     6,
+     8
+    ]
    }
   }
  },
