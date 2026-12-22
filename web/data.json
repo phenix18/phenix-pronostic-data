@@ -6532,6 +6532,216 @@
      6,
      8
     ]
+   },
+   "arrivee": [
+    3,
+    8,
+    6,
+    14,
+    1
+   ]
+  },
+  "2026-12-22": {
+   "course": {
+    "hippodrome": "Vincennes",
+    "code": "R1C1",
+    "nom": "Prix de la Tremblade",
+    "type": "",
+    "distance": "",
+    "terrain": "",
+    "heure": "13:55",
+    "partants": 17
+   },
+   "sources": [
+    {
+     "id": "canalturf",
+     "nom": "Canalturf",
+     "top": [
+      2,
+      5,
+      9,
+      3,
+      16,
+      8,
+      7,
+      13
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zoneturf",
+     "nom": "Zone-Turf",
+     "top": [
+      16,
+      2,
+      3,
+      7,
+      8,
+      4,
+      9,
+      1
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfoo",
+     "nom": "Turfoo",
+     "top": [
+      16,
+      14,
+      17,
+      7,
+      8,
+      2,
+      3,
+      5
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zeturf",
+     "nom": "ZEturf",
+     "top": [
+      2,
+      7,
+      16,
+      5,
+      3,
+      9,
+      8,
+      13
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfomania",
+     "nom": "Turfomania",
+     "top": [
+      16,
+      8,
+      2,
+      3,
+      5,
+      7,
+      9,
+      13
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "ouestfrance",
+     "nom": "Ouest-France",
+     "top": [
+      2,
+      16,
+      5,
+      8,
+      9,
+      3,
+      7,
+      13
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "equidia",
+     "nom": "Equidia Notre Choix",
+     "top": [
+      2,
+      9,
+      7,
+      5,
+      8,
+      16,
+      13,
+      3
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "rdj",
+     "nom": "Rue des Joueurs",
+     "top": [
+      9,
+      5,
+      2,
+      7,
+      16,
+      3,
+      8,
+      13
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "genybet",
+     "nom": "Geny / Presse (Genybet)",
+     "top": [
+      2,
+      16,
+      5,
+      7,
+      8,
+      3,
+      9,
+      13
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      2,
+      3,
+      16,
+      7,
+      5,
+      8,
+      14,
+      13
+     ],
+     "statut": "qualifiee"
+    }
+   ],
+   "fige": {
+    "quand": "2026-12-22 01:19",
+    "nadiya": [],
+    "synthese": [
+     2,
+     16,
+     5,
+     7,
+     9,
+     3,
+     8,
+     14,
+     17
+    ],
+    "fusion": [
+     2,
+     16,
+     5,
+     7,
+     9,
+     3,
+     8,
+     13
+    ]
+   },
+   "matin": {
+    "quand": "2026-12-22 01:19",
+    "fusion": [
+     2,
+     16,
+     5,
+     7,
+     9,
+     3,
+     8,
+     13
+    ],
+    "nb": 10
    }
   }
  },
