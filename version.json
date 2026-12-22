@@ -1,10 +1,10 @@
 {
-  "version": "1.8.2",
-  "notes": "Toutes les courses : la securite 'au moins 2 dans les 3 premiers' affiche aussi le taux du hasard et n'est proposee que si elle le bat nettement.",
+  "version": "1.8.3",
+  "notes": "Toutes les courses : bases et trios confirmes partout en lumineux, chevaux reguliers par reunion, bilan des methodes.",
   "android": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics.apk",
   "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe",
-  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.8.2/Phenix-Pronostics.apk",
-  "androidSha256": "3268135894d7f7fd413efff8cd79f5c165918a9f21c6b2d94b0db9086fc4b660",
-  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.8.2/Phenix-Pronostics-installation.exe",
-  "pcSha256": "695ebc1e590c733af7bd63b7813e327d5934ae46eea9d24facd8e126fc44a093"
+  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.8.3/Phenix-Pronostics.apk",
+  "androidSha256": "cd53c9746ca077097869355ff8793297d237c71f58225b703058ae62b2c4515b",
+  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.8.3/Phenix-Pronostics-installation.exe",
+  "pcSha256": "55c14e1b2958d0babe2ddea52629893e2fd23bc55575e62c3d7c4f146b4a64a6"
 }
