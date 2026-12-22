@@ -1,10 +1,10 @@
 {
-  "version": "1.8.3",
-  "notes": "Toutes les courses : bases et trios confirmes partout en lumineux, chevaux reguliers par reunion, bilan des methodes.",
+  "version": "1.9.0",
+  "notes": "Nouveau module Phenix : pour chaque course, le jeu qui a le moins perdu sur 30 jours (rapports officiels PMU), avec son resultat reel.",
   "android": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics.apk",
   "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe",
-  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.8.3/Phenix-Pronostics.apk",
-  "androidSha256": "cd53c9746ca077097869355ff8793297d237c71f58225b703058ae62b2c4515b",
-  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.8.3/Phenix-Pronostics-installation.exe",
-  "pcSha256": "55c14e1b2958d0babe2ddea52629893e2fd23bc55575e62c3d7c4f146b4a64a6"
+  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.9.0/Phenix-Pronostics.apk",
+  "androidSha256": "5b8dbf29432bf9528361a8a8c42fb01d1fe93c14912a617388ebe118c0edc292",
+  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.9.0/Phenix-Pronostics-installation.exe",
+  "pcSha256": "e626b57f7ad73aa7a688f5e965195d81d3f6e921cf9951ba6f8873aa2cbcbf29"
 }
