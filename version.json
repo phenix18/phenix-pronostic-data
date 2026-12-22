@@ -1,10 +1,10 @@
 {
-  "version": "1.8.0",
-  "notes": "Toutes les courses : module Expert (type de course, distance, terrain), sources les plus regulieres par type, aptitude des chevaux.",
+  "version": "1.8.1",
+  "notes": "Toutes les courses : couple place, au moins 2 chevaux dans les 3 premiers (taux mesures), bilan par reunion ; arrivees avec ex-aequo corrigees.",
   "android": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics.apk",
   "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe",
-  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.8.0/Phenix-Pronostics.apk",
-  "androidSha256": "f00c38d6b5cd45872f5e34cb6c141f0ec673fc45a8769bfd566e25373c6a429b",
-  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.8.0/Phenix-Pronostics-installation.exe",
-  "pcSha256": "e99cc9804fa0a63672677da0ab440491cd4e69bab4cd7bdc598129b0d5a6a7ef"
+  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.8.1/Phenix-Pronostics.apk",
+  "androidSha256": "2b9cc1bbddfe50e3088b00c5833aa62327a2793600b5da6ff02cea5321194706",
+  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.8.1/Phenix-Pronostics-installation.exe",
+  "pcSha256": "c8c32c7feee0299d5918b29e0c640254a37903cd2eba3107a02e4559a5fa35f8"
 }
