@@ -1,10 +1,10 @@
 {
-  "version": "1.9.1",
-  "notes": "Phenix, le joueur prudent, ne joue plus que les courses a base confirmee et dit pourquoi il laisse passer les autres.",
+  "version": "1.9.2",
+  "notes": "Alerte Avis partages : l'appli previent quand le seuil officiel et la synthese des sources ne sont pas d'accord sur le Quinte.",
   "android": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics.apk",
   "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe",
-  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.9.1/Phenix-Pronostics.apk",
-  "androidSha256": "911c341059919ab53bd9feca0a0d8c1882867752ff3d5112f7361978ab0e5c0a",
-  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.9.1/Phenix-Pronostics-installation.exe",
-  "pcSha256": "d06abe2cabc17bf65bde235f7180be8ea36f8379e14b47912351fa3e642edd69"
+  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.9.2/Phenix-Pronostics.apk",
+  "androidSha256": "63809492f08583c388457e5ed690da00a53b3a67eca982e7f54ac9e41483f7cb",
+  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.9.2/Phenix-Pronostics-installation.exe",
+  "pcSha256": "b56beedd27fb045f64ecfb504d7a04e17306f348afc3933db07dea97c227fa77"
 }
