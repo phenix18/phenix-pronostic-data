@@ -6742,6 +6742,166 @@
      13
     ],
     "nb": 10
+   },
+   "arrivee": [
+    14,
+    2,
+    3,
+    9,
+    1
+   ]
+  },
+  "2026-12-23": {
+   "sources": [
+    {
+     "id": "equidia",
+     "nom": "Equidia Notre Choix",
+     "top": [
+      3,
+      7,
+      6,
+      1,
+      2,
+      9,
+      12,
+      4
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "genybet",
+     "nom": "Geny / Presse (Genybet)",
+     "top": [
+      7,
+      3,
+      6,
+      2,
+      15,
+      12,
+      11,
+      1
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "canalturf",
+     "nom": "Canalturf",
+     "top": [
+      6,
+      7,
+      2,
+      3,
+      12,
+      1,
+      4,
+      5
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zoneturf",
+     "nom": "Zone-Turf",
+     "top": [
+      3,
+      15,
+      4,
+      1,
+      2,
+      7,
+      6,
+      12
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfoo",
+     "nom": "Turfoo",
+     "top": [
+      7,
+      2,
+      1,
+      3,
+      9,
+      4,
+      6,
+      15
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zeturf",
+     "nom": "ZEturf",
+     "top": [
+      12,
+      7,
+      15,
+      3,
+      2,
+      6,
+      1,
+      5
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfomania",
+     "nom": "Turfomania",
+     "top": [
+      12,
+      9,
+      6,
+      15,
+      2,
+      7,
+      5,
+      3
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "ouestfrance",
+     "nom": "Ouest-France",
+     "top": [
+      12,
+      7,
+      3,
+      1,
+      6,
+      2,
+      15,
+      9
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      6,
+      15,
+      7,
+      12,
+      2,
+      16,
+      3,
+      1
+     ],
+     "statut": "qualifiee"
+    }
+   ],
+   "matin": {
+    "quand": "2026-12-23 14:48",
+    "fusion": [
+     7,
+     3,
+     6,
+     12,
+     15,
+     2,
+     1,
+     4
+    ],
+    "nb": 9
    }
   }
  },
