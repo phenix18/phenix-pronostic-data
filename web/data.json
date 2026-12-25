@@ -7135,6 +7135,166 @@
      12
     ],
     "nb": 11
+   },
+   "arrivee": [
+    7,
+    12,
+    4,
+    3,
+    5
+   ]
+  },
+  "2026-12-25": {
+   "sources": [
+    {
+     "id": "equidia",
+     "nom": "Equidia Notre Choix",
+     "top": [
+      13,
+      18,
+      7,
+      2,
+      5,
+      1,
+      9,
+      4
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "rdj",
+     "nom": "Rue des Joueurs",
+     "top": [
+      13,
+      2,
+      18,
+      7,
+      6,
+      17,
+      5,
+      9
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "genybet",
+     "nom": "Geny / Presse (Genybet)",
+     "top": [
+      2,
+      7,
+      13,
+      4,
+      9,
+      5,
+      18,
+      1
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "canalturf",
+     "nom": "Canalturf",
+     "top": [
+      7,
+      13,
+      2,
+      5,
+      4,
+      9,
+      18,
+      1
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zeturf",
+     "nom": "ZEturf",
+     "top": [
+      13,
+      2,
+      7,
+      9,
+      18,
+      1,
+      4,
+      6
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfomania",
+     "nom": "Turfomania",
+     "top": [
+      13,
+      18,
+      2,
+      9,
+      8,
+      7,
+      17,
+      3
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "ouestfrance",
+     "nom": "Ouest-France",
+     "top": [
+      13,
+      7,
+      2,
+      18,
+      6,
+      9,
+      4,
+      1
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfoo",
+     "nom": "Turfoo",
+     "top": [
+      7,
+      2,
+      4,
+      1,
+      9,
+      5,
+      13,
+      6
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      13,
+      7,
+      18,
+      9,
+      3,
+      5,
+      17,
+      2
+     ],
+     "statut": "qualifiee"
+    }
+   ],
+   "matin": {
+    "quand": "2026-12-25 14:41",
+    "fusion": [
+     13,
+     7,
+     2,
+     18,
+     9,
+     4,
+     1,
+     5
+    ],
+    "nb": 9
    }
   }
  },
