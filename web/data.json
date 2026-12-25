@@ -7267,6 +7267,17 @@
      "statut": "observation"
     },
     {
+     "id": "pmucontinent",
+     "nom": "PMU Continent (gratuit) Notre Choix",
+     "top": [
+      1,
+      18,
+      4,
+      17
+     ],
+     "statut": "qualifiee"
+    },
+    {
      "id": "turfin",
      "nom": "Turfin",
      "top": [
@@ -7282,6 +7293,24 @@
      "statut": "qualifiee"
     }
    ],
+   "testPmuc": {
+    "choix": [
+     1,
+     18,
+     4,
+     17
+    ],
+    "synthese": [
+     7,
+     13,
+     9,
+     5
+    ],
+    "tocards": [
+     15,
+     2
+    ]
+   },
    "matin": {
     "quand": "2026-12-25 14:41",
     "fusion": [
