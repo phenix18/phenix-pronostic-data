@@ -1,10 +1,10 @@
 {
-  "version": "1.9.3",
-  "notes": "Courses regulieres en vert-bleu : les types de courses valides sur 30 jours sont signales, avec le bilan par reunion (R1, R2, R3) et par jour.",
+  "version": "1.9.4",
+  "notes": "Classement des bases par R et C (R1C1, R1C2...) et couleur blanche et bleue lumineuse pour les courses regulieres et fideles.",
   "android": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics.apk",
   "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe",
-  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.9.3/Phenix-Pronostics.apk",
-  "androidSha256": "022cec578f6a699103a1d0a7c5ecf6004c2994f8271fffa3ac9cbc61eaff852c",
-  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.9.3/Phenix-Pronostics-installation.exe",
-  "pcSha256": "f30c09837fe454718f1085ced9fcc84c4a40eaf5abac59beba808832e7c10589"
+  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.9.4/Phenix-Pronostics.apk",
+  "androidSha256": "e8f5a3f88cb1316e4adb59d1625763cd59443000b9eae8a2edb5a9c7f49ddb12",
+  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.9.4/Phenix-Pronostics-installation.exe",
+  "pcSha256": "2f63d1ce4abc43accb0cd4a5c41a754d525a86c867850abe153a758dce28cbf5"
 }
