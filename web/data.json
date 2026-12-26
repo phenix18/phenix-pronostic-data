@@ -7324,6 +7324,166 @@
      5
     ],
     "nb": 9
+   },
+   "arrivee": [
+    13,
+    2,
+    6,
+    1,
+    4
+   ]
+  },
+  "2026-12-26": {
+   "sources": [
+    {
+     "id": "equidia",
+     "nom": "Equidia Notre Choix",
+     "top": [
+      10,
+      12,
+      9,
+      14,
+      8,
+      7,
+      3,
+      2
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zoneturf",
+     "nom": "Zone-Turf",
+     "top": [
+      8,
+      12,
+      14,
+      5,
+      7,
+      10,
+      9,
+      3
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "canalturf",
+     "nom": "Canalturf",
+     "top": [
+      8,
+      12,
+      14,
+      10,
+      9,
+      2,
+      3,
+      5
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "genybet",
+     "nom": "Geny / Presse (Genybet)",
+     "top": [
+      12,
+      14,
+      8,
+      5,
+      10,
+      9,
+      2,
+      3
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "zeturf",
+     "nom": "ZEturf",
+     "top": [
+      12,
+      8,
+      9,
+      5,
+      14,
+      2,
+      3,
+      10
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfoo",
+     "nom": "Turfoo",
+     "top": [
+      12,
+      2,
+      9,
+      7,
+      8,
+      5,
+      3,
+      10
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfomania",
+     "nom": "Turfomania",
+     "top": [
+      12,
+      3,
+      8,
+      14,
+      2,
+      5,
+      11,
+      6
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "ouestfrance",
+     "nom": "Ouest-France",
+     "top": [
+      14,
+      8,
+      12,
+      10,
+      9,
+      7,
+      3,
+      5
+     ],
+     "statut": "observation"
+    },
+    {
+     "id": "turfin",
+     "nom": "Turfin",
+     "top": [
+      8,
+      2,
+      3,
+      14,
+      5,
+      12,
+      10,
+      9
+     ],
+     "statut": "qualifiee"
+    }
+   ],
+   "matin": {
+    "quand": "2026-12-26 14:05",
+    "fusion": [
+     12,
+     8,
+     14,
+     9,
+     10,
+     2,
+     3,
+     5
+    ],
+    "nb": 9
    }
   }
  },
