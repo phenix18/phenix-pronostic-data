@@ -1,0 +1,10 @@
+{
+  "version": "1.9.8",
+  "notes": "Nouveau : Bilan reel R1, R2 et R3 sur 188 courses classees avant le depart (par confiance, reunion, type et partants). Chaque course de Derniere minute affiche sa confiance : bonne, moyenne ou a eviter. Taux mesures affiches, aucun gain garanti.",
+  "android": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics.apk",
+  "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe",
+  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.9.8/Phenix-Pronostics.apk",
+  "androidSha256": "a7c50ee9254dd3c8476222213055b0c6c6ce352aed867214101d9c6ec46d8ca7",
+  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.9.8/Phenix-Pronostics-installation.exe",
+  "pcSha256": "f01623a6d0363f44feaba7962bb00b7e5764f25e1d0e18b5bafde31a176b142f"
+}

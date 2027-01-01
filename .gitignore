@@ -1,0 +1,7 @@
+signature/
+admin/
+dist/
+build/
+*.keystore
+mot-de-passe.txt
+*.zip
