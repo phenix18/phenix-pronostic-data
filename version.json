@@ -1,10 +1,10 @@
 {
-  "version": "1.10.0",
-  "notes": "Nouveau : numeros qui se suivent a l arrivee, par type de course, terrain et distance, verifies sur 2 ans d arrivees officielles PMU. Information seulement, les pronostics ne changent pas. Aucun gain garanti.",
+  "version": "1.10.1",
+  "notes": "Nouveau : derniere minute R1-R3, chance estimee de la base, du couple place et du trio pour chaque course, et confiance en 4 niveaux. Le classement des chevaux ne change pas. Analyse, pas certitude : aucun gain garanti.",
   "android": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics.apk",
   "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe",
-  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.10.0/Phenix-Pronostics.apk",
-  "androidSha256": "8c6834c8732caa52d5228a4540a9f859672673b3f4262a0ca1c86378068ff6f3",
-  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.10.0/Phenix-Pronostics-installation.exe",
-  "pcSha256": "a12fbb4e4ddddcfbca7843af9c9193823ae10594e0fa753fb18ea403d7e35b61"
+  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.10.1/Phenix-Pronostics.apk",
+  "androidSha256": "bc4973b4d7edfcf026bd376f630a1fac808a79861d4ce7d6bcb41270ff911ef7",
+  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.10.1/Phenix-Pronostics-installation.exe",
+  "pcSha256": "12c3a578e2b1f7146179a856a5923c000e185bf05747c159e8226738a0a50140"
 }
