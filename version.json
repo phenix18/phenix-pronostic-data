@@ -1,10 +1,10 @@
 {
-  "version": "1.9.9",
-  "notes": "Nouveau : Objectif arrivee dans Derniere minute (R1, R2, R3). Phenix indique combien de chevaux prendre pour avoir 2 des 3 premiers, puis 3, 4 ou les 5 premiers, sans ordre, avec le taux mesure. Aucun gain garanti.",
+  "version": "1.10.0",
+  "notes": "Nouveau : numeros qui se suivent a l arrivee, par type de course, terrain et distance, verifies sur 2 ans d arrivees officielles PMU. Information seulement, les pronostics ne changent pas. Aucun gain garanti.",
   "android": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics.apk",
   "pc": "https://github.com/phenix18/phenix-pronostic-data/releases/latest/download/Phenix-Pronostics-installation.exe",
-  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.9.9/Phenix-Pronostics.apk",
-  "androidSha256": "cb4f6f29ab37d924da31ffc1a85feaad467bb27656d5dfd5a129b1c7bff810c8",
-  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.9.9/Phenix-Pronostics-installation.exe",
-  "pcSha256": "f83379fd2de6034ba7b8640fcbf7343dbafe204c22d89d417ccd1565a99d1402"
+  "androidMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.10.0/Phenix-Pronostics.apk",
+  "androidSha256": "8c6834c8732caa52d5228a4540a9f859672673b3f4262a0ca1c86378068ff6f3",
+  "pcMaj": "https://github.com/phenix18/phenix-pronostic-data/releases/download/v1.10.0/Phenix-Pronostics-installation.exe",
+  "pcSha256": "a12fbb4e4ddddcfbca7843af9c9193823ae10594e0fa753fb18ea403d7e35b61"
 }
